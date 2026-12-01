@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01T09:59:53.510463+00:00",
+  "last_updated": "2026-12-01T10:07:28.911538+00:00",
   "market_date": "December 01, 2026",
   "stocks": {
     "ESS": {
@@ -981,6 +981,17 @@
       "published": "2026-11-22T12:00:00Z",
       "summary": "Hiatus Homes pairs a 675 sq ft one-bedroom home with a separate ADU above the garage, nine of them on half an acre in Bend, Oregon, so owners can live in one unit and rent the other.",
       "is_signal": false
+    },
+    {
+      "ticker": null,
+      "company": null,
+      "source": "Protothema.gr",
+      "category": "broad",
+      "title": "Spain after Sanchez: What Feijoo and Abascal are planning for illegal immigration, housing and social rights",
+      "link": "https://en.protothema.gr/2026/11/30/spain-after-sanchez-what-feijoo-and-abascal-are-planning-for-illegal-immigration-housing-and-social-rights/",
+      "published": "2026-11-30T10:03:00Z",
+      "summary": "Stricter immigration policy, tax cuts, reduced environmental obligations, stronger police powers and a return to traditional values \u2013 Where the People's Party and Vox converge and what changes they are planning\nThe post Spain after Sanchez: What Feijoo and Ab\u2026",
+      "is_signal": true
     },
     {
       "ticker": null,
