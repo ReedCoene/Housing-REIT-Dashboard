@@ -1,15 +1,15 @@
 {
-  "last_updated": "2026-12-02T16:58:51.608962+00:00",
-  "market_date": "December 02, 2026",
+  "last_updated": "2026-12-03T21:02:07.339960+00:00",
+  "market_date": "December 03, 2026",
   "stocks": {
     "ESS": {
       "name": "Essex Property Trust",
       "ticker": "ESS",
-      "price": 272.29,
-      "prev_close": 273.67,
-      "pct_change": -0.5,
-      "market_cap": 18788544512,
-      "dividend_yield": 3.79,
+      "price": 274.02,
+      "prev_close": 272.76,
+      "pct_change": 0.46,
+      "market_cap": 18907916288,
+      "dividend_yield": 3.8,
       "fifty_two_week_high": 303.35,
       "fifty_two_week_low": 238.46,
       "next_earnings": "2027-02-03"
@@ -17,11 +17,11 @@
     "MAA": {
       "name": "Mid-America Apartment",
       "ticker": "MAA",
-      "price": 116.5,
-      "prev_close": 116.24,
-      "pct_change": 0.22,
-      "market_cap": 13854554112,
-      "dividend_yield": 5.27,
+      "price": 117.38,
+      "prev_close": 117.01,
+      "pct_change": 0.32,
+      "market_cap": 13959205888,
+      "dividend_yield": 5.23,
       "fifty_two_week_high": 144.41,
       "fifty_two_week_low": 111.71,
       "next_earnings": "2027-02-03"
@@ -29,11 +29,11 @@
     "UDR": {
       "name": "UDR Inc",
       "ticker": "UDR",
-      "price": 36.35,
-      "prev_close": 36.24,
-      "pct_change": 0.32,
-      "market_cap": 13196456960,
-      "dividend_yield": 4.8,
+      "price": 37.05,
+      "prev_close": 36.68,
+      "pct_change": 1.01,
+      "market_cap": 13448733696,
+      "dividend_yield": 4.74,
       "fifty_two_week_high": 42.0,
       "fifty_two_week_low": 33.1,
       "next_earnings": "2027-02-10"
@@ -41,11 +41,11 @@
     "CPT": {
       "name": "Camden Property Trust",
       "ticker": "CPT",
-      "price": 98.15,
-      "prev_close": 98.04,
-      "pct_change": 0.11,
-      "market_cap": 9821839360,
-      "dividend_yield": 4.32,
+      "price": 98.29,
+      "prev_close": 98.5,
+      "pct_change": -0.21,
+      "market_cap": 9836349440,
+      "dividend_yield": 4.3,
       "fifty_two_week_high": 119.81,
       "fifty_two_week_low": 94.9,
       "next_earnings": "2027-02-04"
@@ -53,11 +53,11 @@
     "IRT": {
       "name": "Independence Realty Trust",
       "ticker": "IRT",
-      "price": 14.86,
-      "prev_close": 14.86,
-      "pct_change": 0.03,
-      "market_cap": 3594525952,
-      "dividend_yield": 4.85,
+      "price": 14.88,
+      "prev_close": 14.91,
+      "pct_change": -0.2,
+      "market_cap": 3598153216,
+      "dividend_yield": 4.83,
       "fifty_two_week_high": 17.79,
       "fifty_two_week_low": 14.33,
       "next_earnings": "2027-02-10"
@@ -65,11 +65,11 @@
     "AMH": {
       "name": "American Homes 4 Rent",
       "ticker": "AMH",
-      "price": 32.83,
-      "prev_close": 32.52,
-      "pct_change": 0.97,
-      "market_cap": 13384628224,
-      "dividend_yield": 4.06,
+      "price": 33.08,
+      "prev_close": 33.17,
+      "pct_change": -0.29,
+      "market_cap": 13482460160,
+      "dividend_yield": 3.98,
       "fifty_two_week_high": 35.07,
       "fifty_two_week_low": 27.22,
       "next_earnings": "2027-02-18"
@@ -77,11 +77,11 @@
     "INVH": {
       "name": "Invitation Homes",
       "ticker": "INVH",
-      "price": 27.82,
-      "prev_close": 27.62,
-      "pct_change": 0.71,
-      "market_cap": 16086836224,
-      "dividend_yield": 4.34,
+      "price": 27.55,
+      "prev_close": 27.96,
+      "pct_change": -1.47,
+      "market_cap": 15933572096,
+      "dividend_yield": 4.29,
       "fifty_two_week_high": 30.893,
       "fifty_two_week_low": 24.25,
       "next_earnings": "2027-02-17"
@@ -89,11 +89,11 @@
     "SUI": {
       "name": "Sun Communities",
       "ticker": "SUI",
-      "price": 119.94,
-      "prev_close": 119.16,
-      "pct_change": 0.65,
-      "market_cap": 14884288512,
-      "dividend_yield": 3.76,
+      "price": 121.92,
+      "prev_close": 121.15,
+      "pct_change": 0.63,
+      "market_cap": 15129381888,
+      "dividend_yield": 3.7,
       "fifty_two_week_high": 137.85,
       "fifty_two_week_low": 109.77,
       "next_earnings": "2027-02-23"
@@ -101,11 +101,11 @@
     "ELS": {
       "name": "Equity LifeStyle Properties",
       "ticker": "ELS",
-      "price": 62.93,
-      "prev_close": 62.89,
-      "pct_change": 0.06,
-      "market_cap": 12663524352,
-      "dividend_yield": 3.45,
+      "price": 63.38,
+      "prev_close": 63.33,
+      "pct_change": 0.08,
+      "market_cap": 12754079744,
+      "dividend_yield": 3.43,
       "fifty_two_week_high": 69.0,
       "fifty_two_week_low": 57.46,
       "next_earnings": "2027-01-27"
@@ -113,11 +113,11 @@
     "MRP": {
       "name": "MRP Group",
       "ticker": "MRP",
-      "price": 25.45,
-      "prev_close": 25.54,
-      "pct_change": -0.35,
-      "market_cap": 4225919744,
-      "dividend_yield": 12.37,
+      "price": 25.09,
+      "prev_close": 25.23,
+      "pct_change": -0.55,
+      "market_cap": 4166142464,
+      "dividend_yield": 12.52,
       "fifty_two_week_high": 32.595,
       "fifty_two_week_low": 21.07,
       "next_earnings": "2027-02-25"
@@ -125,11 +125,11 @@
     "NXRT": {
       "name": "NexPoint Residential Trust",
       "ticker": "NXRT",
-      "price": 14.97,
-      "prev_close": 15.09,
-      "pct_change": -0.8,
-      "market_cap": 772508928,
-      "dividend_yield": 14.05,
+      "price": 15.01,
+      "prev_close": 14.96,
+      "pct_change": 0.33,
+      "market_cap": 774573056,
+      "dividend_yield": 14.17,
       "fifty_two_week_high": 31.935,
       "fifty_two_week_low": 14.14,
       "next_earnings": "2027-02-23"
@@ -137,81 +137,92 @@
   },
   "top_gainers": [
     {
+      "name": "UDR Inc",
+      "ticker": "UDR",
+      "price": 37.05,
+      "prev_close": 36.68,
+      "pct_change": 1.01,
+      "market_cap": 13448733696,
+      "dividend_yield": 4.74,
+      "fifty_two_week_high": 42.0,
+      "fifty_two_week_low": 33.1,
+      "next_earnings": "2027-02-10"
+    },
+    {
+      "name": "Sun Communities",
+      "ticker": "SUI",
+      "price": 121.92,
+      "prev_close": 121.15,
+      "pct_change": 0.63,
+      "market_cap": 15129381888,
+      "dividend_yield": 3.7,
+      "fifty_two_week_high": 137.85,
+      "fifty_two_week_low": 109.77,
+      "next_earnings": "2027-02-23"
+    },
+    {
+      "name": "Essex Property Trust",
+      "ticker": "ESS",
+      "price": 274.02,
+      "prev_close": 272.76,
+      "pct_change": 0.46,
+      "market_cap": 18907916288,
+      "dividend_yield": 3.8,
+      "fifty_two_week_high": 303.35,
+      "fifty_two_week_low": 238.46,
+      "next_earnings": "2027-02-03"
+    }
+  ],
+  "top_losers": [
+    {
       "name": "American Homes 4 Rent",
       "ticker": "AMH",
-      "price": 32.83,
-      "prev_close": 32.52,
-      "pct_change": 0.97,
-      "market_cap": 13384628224,
-      "dividend_yield": 4.06,
+      "price": 33.08,
+      "prev_close": 33.17,
+      "pct_change": -0.29,
+      "market_cap": 13482460160,
+      "dividend_yield": 3.98,
       "fifty_two_week_high": 35.07,
       "fifty_two_week_low": 27.22,
       "next_earnings": "2027-02-18"
     },
     {
-      "name": "Invitation Homes",
-      "ticker": "INVH",
-      "price": 27.82,
-      "prev_close": 27.62,
-      "pct_change": 0.71,
-      "market_cap": 16086836224,
-      "dividend_yield": 4.34,
-      "fifty_two_week_high": 30.893,
-      "fifty_two_week_low": 24.25,
-      "next_earnings": "2027-02-17"
-    },
-    {
-      "name": "Sun Communities",
-      "ticker": "SUI",
-      "price": 119.94,
-      "prev_close": 119.16,
-      "pct_change": 0.65,
-      "market_cap": 14884288512,
-      "dividend_yield": 3.76,
-      "fifty_two_week_high": 137.85,
-      "fifty_two_week_low": 109.77,
-      "next_earnings": "2027-02-23"
-    }
-  ],
-  "top_losers": [
-    {
       "name": "MRP Group",
       "ticker": "MRP",
-      "price": 25.45,
-      "prev_close": 25.54,
-      "pct_change": -0.35,
-      "market_cap": 4225919744,
-      "dividend_yield": 12.37,
+      "price": 25.09,
+      "prev_close": 25.23,
+      "pct_change": -0.55,
+      "market_cap": 4166142464,
+      "dividend_yield": 12.52,
       "fifty_two_week_high": 32.595,
       "fifty_two_week_low": 21.07,
       "next_earnings": "2027-02-25"
     },
     {
-      "name": "Essex Property Trust",
-      "ticker": "ESS",
-      "price": 272.29,
-      "prev_close": 273.67,
-      "pct_change": -0.5,
-      "market_cap": 18788544512,
-      "dividend_yield": 3.79,
-      "fifty_two_week_high": 303.35,
-      "fifty_two_week_low": 238.46,
-      "next_earnings": "2027-02-03"
-    },
-    {
-      "name": "NexPoint Residential Trust",
-      "ticker": "NXRT",
-      "price": 14.97,
-      "prev_close": 15.09,
-      "pct_change": -0.8,
-      "market_cap": 772508928,
-      "dividend_yield": 14.05,
-      "fifty_two_week_high": 31.935,
-      "fifty_two_week_low": 14.14,
-      "next_earnings": "2027-02-23"
+      "name": "Invitation Homes",
+      "ticker": "INVH",
+      "price": 27.55,
+      "prev_close": 27.96,
+      "pct_change": -1.47,
+      "market_cap": 15933572096,
+      "dividend_yield": 4.29,
+      "fifty_two_week_high": 30.893,
+      "fifty_two_week_low": 24.25,
+      "next_earnings": "2027-02-17"
     }
   ],
   "news": [
+    {
+      "ticker": "EQR",
+      "company": "Equity Residential",
+      "source": "EQR",
+      "category": "reit",
+      "title": "A $1.5 Billion Fund Bought These 3 Dividend Stocks Last Quarter",
+      "link": "https://www.tikr.com/blog/a-1-5-billion-fund-bought-these-3-dividend-stocks-last-quarter?ref=yahoofinancedividend&tlnk=yf-261203-qwj59gj6&.tsrc=rss",
+      "published": "Thu, 03 Dec 2026 18:40:57 +0000",
+      "summary": "Key TakeawaysA $1. 5 billion fund added to its stakes in Realty Income, Vivmark Residential and Ryman Hospitality Properties in the third quarter, its latest 13F shows.",
+      "is_signal": true
+    },
     {
       "ticker": "EQR",
       "company": "Equity Residential",
@@ -244,17 +255,6 @@
       "published": "Wed, 18 Nov 2026 15:44:02 +0000",
       "summary": "Apartment REITs are legally required to hand most of their income straight to shareholders, but not all of them are equally safe bets right now. Three landlords are collecting rent checks while new construction dries up, and the differences between them could cost you real money.",
       "is_signal": true
-    },
-    {
-      "ticker": "EQR",
-      "company": "Equity Residential",
-      "source": "EQR",
-      "category": "reit",
-      "title": "Multibillion Dollar Opportunity in Maturing Real Estate Debt: Global Asset Management CEO Richard Balles, Live at Nasdaq",
-      "link": "https://finance.yahoo.com/real-estate/articles/commercial-real-estate-debt-global-184455389.html?.tsrc=rss",
-      "published": "Mon, 16 Nov 2026 18:44:55 +0000",
-      "summary": "IPO Edge hosted a fireside chat at Nasdaq MarketSite with Richard Balles, Chief Executive Officer and Chairman\u200b at Global Asset Management Group, Inc. (OTC: GAMG). The in-person interview was joined [\u2026]",
-      "is_signal": false
     },
     {
       "ticker": "AVB",
@@ -437,6 +437,17 @@
       "company": "Camden Property Trust",
       "source": "CPT",
       "category": "reit",
+      "title": "Camden Property Trust Announces Fourth Quarter 2026 Dividend",
+      "link": "https://finance.yahoo.com/real-estate/articles/camden-property-trust-announces-fourth-211500240.html?.tsrc=rss",
+      "published": "Wed, 02 Dec 2026 21:15:00 +0000",
+      "summary": "HOUSTON, December 02, 2026--The Board of Trust Managers of Camden Property Trust (NYSE:CPT) (the \"Company\") declared a fourth quarter cash dividend of $1.06 per share to holders of record as of December 16, 2026 of its Common Shares of Beneficial Interest. The dividend is to be paid on January 15, 2\u2026",
+      "is_signal": true
+    },
+    {
+      "ticker": "CPT",
+      "company": "Camden Property Trust",
+      "source": "CPT",
+      "category": "reit",
       "title": "Better Dividend Stock for Retirees: Gaming and Leisure Properties vs. Camden Property Trust",
       "link": "https://www.tikr.com/blog/better-dividend-stock-for-retirees-gaming-and-leisure-properties-vs-camden-property-trust?ref=yahoofinancedividend&tlnk=yf-261124-6m2f9xmh&.tsrc=rss",
       "published": "Mon, 23 Nov 2026 22:25:42 +0000",
@@ -464,17 +475,6 @@
       "published": "Thu, 19 Nov 2026 00:05:16 +0000",
       "summary": "Key TakeawaysA hypothetical $1. 5 million portfolio split evenly across Kimco Realty, Camden Property Trust and STAG Industrial pays about $64,800 a year in dividends at today\u2019s prices, or about $5,400 a month.",
       "is_signal": true
-    },
-    {
-      "ticker": "CPT",
-      "company": "Camden Property Trust",
-      "source": "CPT",
-      "category": "reit",
-      "title": "Are Wall Street Analysts Predicting Camden\u2019s Stock Will Climb or Sink?",
-      "link": "https://www.barchart.com/story/news/8855450/are-wall-street-analysts-predicting-camdens-stock-will-climb-or-sink?.tsrc=rss",
-      "published": "Mon, 16 Nov 2026 14:14:08 +0000",
-      "summary": "Camden has underperformed the broader market over the past year, and Wall Street remains cautious about the stock.",
-      "is_signal": false
     },
     {
       "ticker": "IRT",
@@ -569,6 +569,17 @@
       "company": "Invitation Homes",
       "source": "INVH",
       "category": "reit",
+      "title": "As Recent Technology Disruptions Raise the Stakes for CIOs and CISOs, HMG Strategy Convenes Austin Executive Summit December 8",
+      "link": "https://finance.yahoo.com/technology/articles/recent-technology-disruptions-raise-stakes-143000856.html?.tsrc=rss",
+      "published": "Thu, 03 Dec 2026 14:30:00 +0000",
+      "summary": "Technology leaders from 3M, Sammons Financial, Invitation Homes and Q2 will address AI, cybersecurity, enterprise resilience and preparedness for future disruptionsFAIRFIELD, Conn., Dec. 03, 2026 (GLOBE NEWSWIRE) -- Recent disruptions across critical technology infrastructure have underscored the st\u2026",
+      "is_signal": false
+    },
+    {
+      "ticker": "INVH",
+      "company": "Invitation Homes",
+      "source": "INVH",
+      "category": "reit",
       "title": "Invitation Home (INVH) Up 4.4% Since Last Earnings Report: Can It Continue?",
       "link": "https://finance.yahoo.com/markets/stocks/articles/invitation-home-invh-4-4-153027711.html?.tsrc=rss",
       "published": "Fri, 27 Nov 2026 15:30:27 +0000",
@@ -595,17 +606,6 @@
       "link": "https://www.tikr.com/blog/a-1200000-portfolio-in-prudential-nike-and-invitation-homes-pays-54568-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261121-wm2j9qmj&.tsrc=rss",
       "published": "Sat, 21 Nov 2026 15:51:26 +0000",
       "summary": "Key TakeawaysA $1. 2 million portfolio split evenly across Prudential Financial, Nike and Invitation Homes pays about $57,200 a year in dividends at today\u2019s prices, or about $4,770 a month.",
-      "is_signal": true
-    },
-    {
-      "ticker": "INVH",
-      "company": "Invitation Homes",
-      "source": "INVH",
-      "category": "reit",
-      "title": "A 70-Year-Old With $1,000,000 in Nike, Invitation Homes and Eversource Collects $3,739 a Month in Dividends. How Safe Is Each Check?",
-      "link": "https://www.tikr.com/blog/a-70-year-old-with-1000000-in-nike-invitation-homes-and-eversource-collects-3741-a-month-in-dividends-how-safe-is-each-check?ref=yahoofinancedividend&tlnk=yf-261118-g8c8h26c&.tsrc=rss",
-      "published": "Wed, 18 Nov 2026 22:35:31 +0000",
-      "summary": "Key TakeawaysA $1,000,000 portfolio split evenly across Nike, Invitation Homes and Eversource Energy pays about $44,900 a year in dividends at today\u2019s prices, a 4. 5% yield.",
       "is_signal": true
     },
     {
@@ -789,21 +789,10 @@
       "company": null,
       "source": "HousingWire",
       "category": "broad",
-      "title": "Commission litigation continues as Batton appeals filed, MV Realty sued in Michigan",
-      "link": "https://www.housingwire.com/articles/batton-settlement-appeals-mv-realty/",
-      "published": "Wed, 02 Dec 2026 14:51:26 +0000",
-      "summary": "<p>Keller Williams and REMAX settlement approvals are under appeal, Michigan alleges a 40-year listing right tied to $300 to $5,000 payments</p>",
-      "is_signal": true
-    },
-    {
-      "ticker": null,
-      "company": null,
-      "source": "HousingWire",
-      "category": "broad",
-      "title": "Mortgage applications fall 3.6% as rates dip to 7.28%",
-      "link": "https://www.housingwire.com/articles/mortgage-applications-fall-3-6/",
-      "published": "Wed, 02 Dec 2026 14:49:09 +0000",
-      "summary": "<p>MBA says the refinance index is at its slowest pace since January 2025, with rates still above 7% \n</p>",
+      "title": "AI will fail without clean homebuilding data, here is the fix",
+      "link": "https://www.housingwire.com/articles/homebuilding-data-not-software/",
+      "published": "Thu, 03 Dec 2026 20:49:24 +0000",
+      "summary": "<p>Legacy systems can stay, but a normalized data layer is required before AI and analytics scale</p>",
       "is_signal": false
     },
     {
@@ -811,21 +800,10 @@
       "company": null,
       "source": "HousingWire",
       "category": "broad",
-      "title": "2027 housing reform brawls pit state lawmakers against cities",
-      "link": "https://www.housingwire.com/articles/2027-housing-reform-brawls/",
-      "published": "Wed, 02 Dec 2026 12:47:17 +0000",
-      "summary": "<p>Texas mayors are pushing back as Virginia, Michigan, Nevada, and Illinois weigh how much zoning power states should take</p>",
-      "is_signal": true
-    },
-    {
-      "ticker": null,
-      "company": null,
-      "source": "HousingWire",
-      "category": "broad",
-      "title": "Before you scale a lead channel, price the loan, not the lead",
-      "link": "https://www.housingwire.com/articles/price-loan-not-lead/",
-      "published": "Wed, 02 Dec 2026 08:00:00 +0000",
-      "summary": "<p>MBA data shows $11,615 per loan cost and a $30 pretax loss per loan; margins leave little room for hidden channel drag \n</p>",
+      "title": "Gen Z drives VA purchase growth as younger veterans enter costly markets",
+      "link": "https://www.housingwire.com/articles/gen-z-buyers-drive-va-purchase-growth-fy26/",
+      "published": "Thu, 03 Dec 2026 20:12:20 +0000",
+      "summary": "<p>VA purchase loans among this group climbed 30% in fiscal year 2026</p>",
       "is_signal": false
     },
     {
@@ -833,10 +811,32 @@
       "company": null,
       "source": "HousingWire",
       "category": "broad",
-      "title": "Why AI hasn\u2019t lowered your cost per loan",
-      "link": "https://www.housingwire.com/articles/ai-cost-per-loan/",
-      "published": "Wed, 02 Dec 2026 08:00:00 +0000",
-      "summary": "<p>When vetting AI vendors, lenders should ask whether the system evaluates the entire loan file, which policies it applies and who approves what it learns</p>",
+      "title": "HighTechLending targets financial advisers with launch of new EquitySelect HELOC option",
+      "link": "https://www.housingwire.com/articles/hightechlending-equityselect-for-advisors-heloc-launch/",
+      "published": "Thu, 03 Dec 2026 18:01:49 +0000",
+      "summary": "<p>Move reflects growing integration of home equity planning into retirement strategies as homeowners sit on trillions in housing wealth</p>",
+      "is_signal": false
+    },
+    {
+      "ticker": null,
+      "company": null,
+      "source": "HousingWire",
+      "category": "broad",
+      "title": "Optimal Blue names Erin Wester CEO effective Jan. 1",
+      "link": "https://www.housingwire.com/articles/optimal-blue-wester-ceo-2027/",
+      "published": "Thu, 03 Dec 2026 18:01:00 +0000",
+      "summary": "<p>Current CEO Joe Tyrrell will lead Orion Software Group and continue as Optimal Blue chairman and strategic adviser</p>",
+      "is_signal": false
+    },
+    {
+      "ticker": null,
+      "company": null,
+      "source": "HousingWire",
+      "category": "broad",
+      "title": "Real estate\u2019s independent contractor model gets a boost from Congress",
+      "link": "https://www.housingwire.com/articles/house-bill-agent-contractors/",
+      "published": "Thu, 03 Dec 2026 16:54:08 +0000",
+      "summary": "<p>H.R. 3495 targets Fair Labor Standards Act classification as NAR cites 89% of members as independent contractors</p>",
       "is_signal": false
     },
     {
@@ -908,6 +908,17 @@
     {
       "ticker": null,
       "company": null,
+      "source": "NerdWallet",
+      "category": "broad",
+      "title": "2027 Housing Market: Hope for a Rebound, Plan Around Reality",
+      "link": "https://www.nerdwallet.com/mortgages/news/housing-market-predictions-2027",
+      "published": "2026-12-01T17:56:19Z",
+      "summary": "NerdWallet's predictions for what the new year has in store for home buyers, homeowners and renters.",
+      "is_signal": false
+    },
+    {
+      "ticker": null,
+      "company": null,
       "source": "ABC News (AU)",
       "category": "broad",
       "title": "Tourist town workers priced out of rentals and sleeping in swags",
@@ -959,39 +970,6 @@
       "published": "2026-11-23T19:34:29Z",
       "summary": "A 69-year-old Newcastle bus driver is planning to move more than 1,000 kilometres away \u2014 and keep working \u2014 in a bid to afford somewhere to rent.",
       "is_signal": true
-    },
-    {
-      "ticker": null,
-      "company": null,
-      "source": "CBC News",
-      "category": "broad",
-      "title": "Inside India's bold plan to transform its largest slum, Dharavi, into a multibillion-dollar development",
-      "link": "https://www.cbc.ca/news/world/india-biggest-slum-dharavi-redevelopment-9.7426347",
-      "published": "2026-11-23T09:00:00Z",
-      "summary": "India's largest slum is being cleared to make room for a modern urban development to include rehabilitated slum housing plus luxury condos and office towers. It's a massive regeneration project, funded by private and public money. But will it work?",
-      "is_signal": false
-    },
-    {
-      "ticker": null,
-      "company": null,
-      "source": "The Punch",
-      "category": "broad",
-      "title": "Atiku vows to protect traditional rulers\u2019 authority",
-      "link": "https://punchng.com/atiku-vows-to-protect-traditional-rulers-authority/",
-      "published": "2026-12-01T16:52:51Z",
-      "summary": "ADC presidential candidate Atiku Abubakar pledges to protect traditional rulers\u2019 authority if elected in 2027, during a visit to the Ewi of Ado-Ekiti\u2019s pal\n\nRead More: https://punchng.com/atiku-vows-to-protect-traditional-rulers-authority/",
-      "is_signal": false
-    },
-    {
-      "ticker": null,
-      "company": null,
-      "source": "Ewtnnews.com",
-      "category": "broad",
-      "title": "This is Pope Leo XIV\u2019s prayer intention for the month of December",
-      "link": "https://www.ewtnnews.com/vatican/this-is-pope-leo-xiv-s-prayer-intention-for-the-month-of-december",
-      "published": "2026-12-01T16:40:00Z",
-      "summary": "Pope Leo XIV\u2019s prayer intention for the month of December is for single-parent families.",
-      "is_signal": false
     }
   ],
   "weekly_report": null,
