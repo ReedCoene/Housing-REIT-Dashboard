@@ -1,14 +1,14 @@
 {
-  "last_updated": "2026-12-09T06:01:37.527145+00:00",
-  "market_date": "December 09, 2026",
+  "last_updated": "2026-12-10T09:48:55.638568+00:00",
+  "market_date": "December 10, 2026",
   "stocks": {
     "ESS": {
       "name": "Essex Property Trust",
       "ticker": "ESS",
-      "price": 274.27,
-      "prev_close": 274.35,
-      "pct_change": -0.03,
-      "market_cap": 18925166592,
+      "price": 269.07,
+      "prev_close": 274.27,
+      "pct_change": -1.9,
+      "market_cap": 18566356992,
       "dividend_yield": 3.78,
       "fifty_two_week_high": 303.35,
       "fifty_two_week_low": 238.46,
@@ -17,11 +17,11 @@
     "MAA": {
       "name": "Mid-America Apartment",
       "ticker": "MAA",
-      "price": 116.88,
-      "prev_close": 116.85,
-      "pct_change": 0.03,
-      "market_cap": 13899744256,
-      "dividend_yield": 5.24,
+      "price": 115.33,
+      "prev_close": 116.88,
+      "pct_change": -1.33,
+      "market_cap": 13715414016,
+      "dividend_yield": 5.25,
       "fifty_two_week_high": 144.41,
       "fifty_two_week_low": 111.71,
       "next_earnings": "2027-02-03"
@@ -29,11 +29,11 @@
     "UDR": {
       "name": "UDR Inc",
       "ticker": "UDR",
-      "price": 36.83,
-      "prev_close": 37.14,
-      "pct_change": -0.83,
-      "market_cap": 13368877056,
-      "dividend_yield": 4.69,
+      "price": 36.45,
+      "prev_close": 36.83,
+      "pct_change": -1.03,
+      "market_cap": 13230941184,
+      "dividend_yield": 4.72,
       "fifty_two_week_high": 42.0,
       "fifty_two_week_low": 33.1,
       "next_earnings": "2027-02-10"
@@ -41,11 +41,11 @@
     "CPT": {
       "name": "Camden Property Trust",
       "ticker": "CPT",
-      "price": 98.05,
-      "prev_close": 98.27,
-      "pct_change": -0.22,
-      "market_cap": 9811832832,
-      "dividend_yield": 4.31,
+      "price": 96.92,
+      "prev_close": 98.05,
+      "pct_change": -1.15,
+      "market_cap": 9698753536,
+      "dividend_yield": 4.32,
       "fifty_two_week_high": 119.81,
       "fifty_two_week_low": 94.9,
       "next_earnings": "2027-02-04"
@@ -53,10 +53,10 @@
     "IRT": {
       "name": "Independence Realty Trust",
       "ticker": "IRT",
-      "price": 14.93,
-      "prev_close": 14.95,
-      "pct_change": -0.13,
-      "market_cap": 3610243840,
+      "price": 14.8,
+      "prev_close": 14.93,
+      "pct_change": -0.87,
+      "market_cap": 3578808320,
       "dividend_yield": 4.82,
       "fifty_two_week_high": 17.79,
       "fifty_two_week_low": 14.33,
@@ -65,11 +65,11 @@
     "AMH": {
       "name": "American Homes 4 Rent",
       "ticker": "AMH",
-      "price": 33.51,
-      "prev_close": 33.43,
-      "pct_change": 0.24,
-      "market_cap": 13659780096,
-      "dividend_yield": 3.95,
+      "price": 32.98,
+      "prev_close": 33.51,
+      "pct_change": -1.58,
+      "market_cap": 13443734528,
+      "dividend_yield": 3.94,
       "fifty_two_week_high": 35.07,
       "fifty_two_week_low": 27.22,
       "next_earnings": "2027-02-18"
@@ -77,11 +77,11 @@
     "INVH": {
       "name": "Invitation Homes",
       "ticker": "INVH",
-      "price": 27.53,
-      "prev_close": 27.56,
-      "pct_change": -0.11,
-      "market_cap": 15922006016,
-      "dividend_yield": 4.35,
+      "price": 27.08,
+      "prev_close": 27.53,
+      "pct_change": -1.63,
+      "market_cap": 15661748224,
+      "dividend_yield": 4.36,
       "fifty_two_week_high": 30.893,
       "fifty_two_week_low": 24.25,
       "next_earnings": "2027-02-17"
@@ -89,11 +89,11 @@
     "SUI": {
       "name": "Sun Communities",
       "ticker": "SUI",
-      "price": 119.08,
-      "prev_close": 121.39,
-      "pct_change": -1.9,
-      "market_cap": 14777564160,
-      "dividend_yield": 3.69,
+      "price": 119.53,
+      "prev_close": 119.08,
+      "pct_change": 0.38,
+      "market_cap": 14833408000,
+      "dividend_yield": 3.76,
       "fifty_two_week_high": 137.85,
       "fifty_two_week_low": 109.77,
       "next_earnings": "2027-02-23"
@@ -101,11 +101,11 @@
     "ELS": {
       "name": "Equity LifeStyle Properties",
       "ticker": "ELS",
-      "price": 62.73,
-      "prev_close": 63.38,
-      "pct_change": -1.03,
-      "market_cap": 12623278080,
-      "dividend_yield": 3.42,
+      "price": 62.37,
+      "prev_close": 62.73,
+      "pct_change": -0.57,
+      "market_cap": 12550834176,
+      "dividend_yield": 3.46,
       "fifty_two_week_high": 69.0,
       "fifty_two_week_low": 57.46,
       "next_earnings": "2027-01-27"
@@ -113,11 +113,11 @@
     "MRP": {
       "name": "MRP Group",
       "ticker": "MRP",
-      "price": 24.75,
-      "prev_close": 25.04,
-      "pct_change": -1.16,
-      "market_cap": 4109686016,
-      "dividend_yield": 12.62,
+      "price": 24.89,
+      "prev_close": 24.75,
+      "pct_change": 0.57,
+      "market_cap": 4132932608,
+      "dividend_yield": 12.77,
       "fifty_two_week_high": 32.595,
       "fifty_two_week_low": 21.07,
       "next_earnings": "2027-02-25"
@@ -125,11 +125,11 @@
     "NXRT": {
       "name": "NexPoint Residential Trust",
       "ticker": "NXRT",
-      "price": 14.62,
-      "prev_close": 14.09,
-      "pct_change": 3.76,
-      "market_cap": 754447552,
-      "dividend_yield": 15.05,
+      "price": 14.61,
+      "prev_close": 14.62,
+      "pct_change": -0.07,
+      "market_cap": 753931520,
+      "dividend_yield": 14.5,
       "fifty_two_week_high": 31.935,
       "fifty_two_week_low": 13.83,
       "next_earnings": "2027-02-23"
@@ -137,63 +137,13 @@
   },
   "top_gainers": [
     {
-      "name": "NexPoint Residential Trust",
-      "ticker": "NXRT",
-      "price": 14.62,
-      "prev_close": 14.09,
-      "pct_change": 3.76,
-      "market_cap": 754447552,
-      "dividend_yield": 15.05,
-      "fifty_two_week_high": 31.935,
-      "fifty_two_week_low": 13.83,
-      "next_earnings": "2027-02-23"
-    },
-    {
-      "name": "American Homes 4 Rent",
-      "ticker": "AMH",
-      "price": 33.51,
-      "prev_close": 33.43,
-      "pct_change": 0.24,
-      "market_cap": 13659780096,
-      "dividend_yield": 3.95,
-      "fifty_two_week_high": 35.07,
-      "fifty_two_week_low": 27.22,
-      "next_earnings": "2027-02-18"
-    },
-    {
-      "name": "Mid-America Apartment",
-      "ticker": "MAA",
-      "price": 116.88,
-      "prev_close": 116.85,
-      "pct_change": 0.03,
-      "market_cap": 13899744256,
-      "dividend_yield": 5.24,
-      "fifty_two_week_high": 144.41,
-      "fifty_two_week_low": 111.71,
-      "next_earnings": "2027-02-03"
-    }
-  ],
-  "top_losers": [
-    {
-      "name": "Equity LifeStyle Properties",
-      "ticker": "ELS",
-      "price": 62.73,
-      "prev_close": 63.38,
-      "pct_change": -1.03,
-      "market_cap": 12623278080,
-      "dividend_yield": 3.42,
-      "fifty_two_week_high": 69.0,
-      "fifty_two_week_low": 57.46,
-      "next_earnings": "2027-01-27"
-    },
-    {
       "name": "MRP Group",
       "ticker": "MRP",
-      "price": 24.75,
-      "prev_close": 25.04,
-      "pct_change": -1.16,
-      "market_cap": 4109686016,
-      "dividend_yield": 12.62,
+      "price": 24.89,
+      "prev_close": 24.75,
+      "pct_change": 0.57,
+      "market_cap": 4132932608,
+      "dividend_yield": 12.77,
       "fifty_two_week_high": 32.595,
       "fifty_two_week_low": 21.07,
       "next_earnings": "2027-02-25"
@@ -201,14 +151,64 @@
     {
       "name": "Sun Communities",
       "ticker": "SUI",
-      "price": 119.08,
-      "prev_close": 121.39,
-      "pct_change": -1.9,
-      "market_cap": 14777564160,
-      "dividend_yield": 3.69,
+      "price": 119.53,
+      "prev_close": 119.08,
+      "pct_change": 0.38,
+      "market_cap": 14833408000,
+      "dividend_yield": 3.76,
       "fifty_two_week_high": 137.85,
       "fifty_two_week_low": 109.77,
       "next_earnings": "2027-02-23"
+    },
+    {
+      "name": "NexPoint Residential Trust",
+      "ticker": "NXRT",
+      "price": 14.61,
+      "prev_close": 14.62,
+      "pct_change": -0.07,
+      "market_cap": 753931520,
+      "dividend_yield": 14.5,
+      "fifty_two_week_high": 31.935,
+      "fifty_two_week_low": 13.83,
+      "next_earnings": "2027-02-23"
+    }
+  ],
+  "top_losers": [
+    {
+      "name": "American Homes 4 Rent",
+      "ticker": "AMH",
+      "price": 32.98,
+      "prev_close": 33.51,
+      "pct_change": -1.58,
+      "market_cap": 13443734528,
+      "dividend_yield": 3.94,
+      "fifty_two_week_high": 35.07,
+      "fifty_two_week_low": 27.22,
+      "next_earnings": "2027-02-18"
+    },
+    {
+      "name": "Invitation Homes",
+      "ticker": "INVH",
+      "price": 27.08,
+      "prev_close": 27.53,
+      "pct_change": -1.63,
+      "market_cap": 15661748224,
+      "dividend_yield": 4.36,
+      "fifty_two_week_high": 30.893,
+      "fifty_two_week_low": 24.25,
+      "next_earnings": "2027-02-17"
+    },
+    {
+      "name": "Essex Property Trust",
+      "ticker": "ESS",
+      "price": 269.07,
+      "prev_close": 274.27,
+      "pct_change": -1.9,
+      "market_cap": 18566356992,
+      "dividend_yield": 3.78,
+      "fifty_two_week_high": 303.35,
+      "fifty_two_week_low": 238.46,
+      "next_earnings": "2027-02-03"
     }
   ],
   "news": [
@@ -393,6 +393,17 @@
       "company": "UDR Inc",
       "source": "UDR",
       "category": "reit",
+      "title": "A 65-Year-Old With $500,000 in Prudential, UDR and Kimberly-Clark Collects $1,975 a Month in Dividends. How Safe Is Each Check?",
+      "link": "https://www.tikr.com/blog/a-65-year-old-with-500000-in-prudential-udr-and-kimberly-clark-collects-1960-a-month-in-dividends-how-safe-is-each-check?ref=yahoofinancedividend&tlnk=yf-261209-gc953c2p&.tsrc=rss",
+      "published": "Wed, 09 Dec 2026 13:51:11 +0000",
+      "summary": "Key TakeawaysA hypothetical 65-year-old with $500,000 split evenly across Prudential Financial, UDR and Kimberly-Clark collects about $23,700 a year in dividends, or about $1,970 a month. Prudential\u2019s dividend took 37% of normalized EPS in fiscal 2025 and UDR\u2019s took 77% of AFFO, both comfortable lev\u2026",
+      "is_signal": true
+    },
+    {
+      "ticker": "UDR",
+      "company": "UDR Inc",
+      "source": "UDR",
+      "category": "reit",
       "title": "Better Dividend Stock for Retirees: American Tower vs. UDR",
       "link": "https://www.tikr.com/blog/better-dividend-stock-for-retirees-american-tower-vs-udr?ref=yahoofinancedividend&tlnk=yf-261124-mg54j864&.tsrc=rss",
       "published": "Mon, 23 Nov 2026 22:25:48 +0000",
@@ -420,17 +431,6 @@
       "published": "Sat, 21 Nov 2026 11:20:31 +0000",
       "summary": "Key TakeawaysA hypothetical $400,000 portfolio split evenly across T. Rowe Price, ONEOK and UDR pays about $20,200 a year in dividends at today\u2019s prices, a 5.",
       "is_signal": true
-    },
-    {
-      "ticker": "UDR",
-      "company": "UDR Inc",
-      "source": "UDR",
-      "category": "reit",
-      "title": "Can UDR (UDR) Stay Undervalued After A 24% Three Year Gain?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/udr-udr-stay-undervalued-24-171314764.html?.tsrc=rss",
-      "published": "Thu, 12 Nov 2026 17:13:14 +0000",
-      "summary": "UDR has delivered a 24.3% gain over the past three years, while also announcing a large joint venture and fresh capital plans, so the immediate question is whether the current US$36.56 share price lines up with the apartment landlord's cash flow profile. With a Discounted Cash Flow (DCF) estimate av\u2026",
-      "is_signal": false
     },
     {
       "ticker": "CPT",
@@ -481,6 +481,17 @@
       "company": "Independence Realty Trust",
       "source": "IRT",
       "category": "reit",
+      "title": "Independence Realty Trust (IRT) Stock Looks Below Fair Value On Cash Flow",
+      "link": "https://finance.yahoo.com/real-estate/articles/independence-realty-trust-irt-stock-091322869.html?.tsrc=rss",
+      "published": "Wed, 09 Dec 2026 09:13:22 +0000",
+      "summary": "Independence Realty Trust has had a choppy run over the past few years, and that history puts extra focus on whether the current share price lines up with the cash the real estate investment trust can generate. With the stock last closing at US$14.93, the key issue for investors is how that market t\u2026",
+      "is_signal": true
+    },
+    {
+      "ticker": "IRT",
+      "company": "Independence Realty Trust",
+      "source": "IRT",
+      "category": "reit",
       "title": "Independence Realty Trust to Expand Its Board; Appoints Two Centerspace Directors",
       "link": "https://finance.yahoo.com/real-estate/articles/independence-realty-trust-expand-board-133000700.html?.tsrc=rss",
       "published": "Wed, 25 Nov 2026 13:30:00 +0000",
@@ -510,14 +521,14 @@
       "is_signal": true
     },
     {
-      "ticker": "IRT",
-      "company": "Independence Realty Trust",
-      "source": "IRT",
+      "ticker": "AMH",
+      "company": "American Homes 4 Rent",
+      "source": "AMH",
       "category": "reit",
-      "title": "Independence Realty Trust Stockholders and Centerspace Shareholders Approve Merger",
-      "link": "https://finance.yahoo.com/real-estate/articles/independence-realty-trust-stockholders-centerspace-210500535.html?.tsrc=rss",
-      "published": "Tue, 10 Nov 2026 21:05:00 +0000",
-      "summary": "PHILADELPHIA & MINNEAPOLIS, November 10, 2026--Independence Realty Trust, Inc. (NYSE: IRT) (\"IRT\"), a multifamily real estate investment trust (\"REIT\") included in the S&amp;P MidCap 400 Index, and Centerspace (NYSE: CSR) (\"Centerspace\"), a multifamily REIT, today announced that, at their respective\u2026",
+      "title": "A $400,000 Portfolio in HP, American Homes 4 Rent and Franklin Templeton Pays $16,050 a Year in Dividends. Here\u2019s What Happens if One Cuts",
+      "link": "https://www.tikr.com/blog/a-400000-portfolio-in-hp-american-homes-4-rent-and-franklin-templeton-pays-15795-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261209-gwh3xqv2&.tsrc=rss",
+      "published": "Wed, 09 Dec 2026 20:36:05 +0000",
+      "summary": "Key TakeawaysA $400,000 portfolio split evenly across HP, American Homes 4 Rent and Franklin Templeton pays about $16,100 a year in dividends, or about $1,340 a month. HP\u2019s dividend takes 34% of its free cash flow, and American Homes 4 Rent\u2019s takes 71% of its AFFO.",
       "is_signal": true
     },
     {
@@ -551,17 +562,6 @@
       "link": "https://finance.yahoo.com/real-estate/articles/amh-announces-distributions-211000860.html?.tsrc=rss",
       "published": "Wed, 11 Nov 2026 21:10:00 +0000",
       "summary": "AMH (NYSE: AMH) (the \"Company\"), a leading large-scale integrated owner, operator and developer of single-family rental homes, today announced that the Board of Trustees declared a dividend of $0.33 per share on the Company's common shares for the fourth quarter of 2026. The distribution will be pay\u2026",
-      "is_signal": true
-    },
-    {
-      "ticker": "AMH",
-      "company": "American Homes 4 Rent",
-      "source": "AMH",
-      "category": "reit",
-      "title": "American Homes 4 Rent Q3 Earnings Call Highlights",
-      "link": "https://www.marketbeat.com/instant-alerts/transcript-american-homes-4-rent-q3-earnings-call-highlights-2026-11-06/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-      "published": "Fri, 06 Nov 2026 23:14:25 +0000",
-      "summary": "American Homes 4 Rent (NYSE:AMH) raised its 2026 earnings outlook after reporting third-quarter growth in rental revenue and receiving property tax assessments that came in below its expectations in several states. The single-family rental company increased the midpoint of its full-year core funds",
       "is_signal": true
     },
     {
@@ -789,10 +789,10 @@
       "company": null,
       "source": "HousingWire",
       "category": "broad",
-      "title": "Owens Corning pushed to consider sale or refocus on roofing",
-      "link": "https://www.housingwire.com/articles/ancora-owens-corning-sale/",
-      "published": "Tue, 08 Dec 2026 21:45:23 +0000",
-      "summary": "<p>An activist investor questions company leadership after $1.6B in impairments tied to its doors business \n\n</p>",
+      "title": "How builders can recruit new-home sales talent before they need it",
+      "link": "https://www.housingwire.com/articles/new-home-sales-recruiting/",
+      "published": "Thu, 10 Dec 2026 08:00:00 +0000",
+      "summary": "<p>New Home Star shows how homebuilder sales recruiting can anticipate staffing gaps and how new-home sales training can help hires from other industries get up to speed</p>",
       "is_signal": false
     },
     {
@@ -800,43 +800,43 @@
       "company": null,
       "source": "HousingWire",
       "category": "broad",
-      "title": "Toll Brothers outlook for 2027 points to choppy demand",
-      "link": "https://www.housingwire.com/articles/toll-brothers-2027-outlook/",
-      "published": "Tue, 08 Dec 2026 21:05:44 +0000",
-      "summary": "<p>Luxury homebuilder guides to 8,500 to 9,500 closings, with a 4,097 home backlog covering 43% to 48% of the range</p>",
-      "is_signal": true
+      "title": "Insurance is rewriting the mortgage payment \u2014 even on a fixed-rate loan",
+      "link": "https://www.housingwire.com/articles/homeowners-insurance-escrow-payments/",
+      "published": "Thu, 10 Dec 2026 08:00:00 +0000",
+      "summary": "<p>Cotality projects 65% of escrow accounts short in 2026, averaging a $2,157 gap that resets monthly payments</p>",
+      "is_signal": false
     },
     {
       "ticker": null,
       "company": null,
       "source": "HousingWire",
       "category": "broad",
-      "title": "\u2018Where is the AI?\u2019 Mortgage industry wrestles with new GSE standards",
-      "link": "https://www.housingwire.com/articles/mortgage-ai-governance-fannie-freddie/",
-      "published": "Tue, 08 Dec 2026 20:38:04 +0000",
-      "summary": "<p>Fannie and Freddie AI guidance exposes governance gaps across mortgage companies</p>",
-      "is_signal": true
+      "title": "Lumber got cheaper. Your new home didn\u2019t.",
+      "link": "https://www.housingwire.com/articles/lumber-drop-home-prices/",
+      "published": "Thu, 10 Dec 2026 08:00:00 +0000",
+      "summary": "<p>A 10.9% lumber drop saves about $800 per home, while loan interest and delays can add $13,000 plus per home</p>",
+      "is_signal": false
     },
     {
       "ticker": null,
       "company": null,
       "source": "HousingWire",
       "category": "broad",
-      "title": "Senator urges Congress to declare a national housing emergency",
-      "link": "https://www.housingwire.com/articles/slotkin-national-housing-emergency/",
-      "published": "Tue, 08 Dec 2026 19:48:29 +0000",
-      "summary": "<p>Elissa Slotkin (D-MI) pegged the nation's housing deficit at 4 million units and called for pro-supply reforms</p>",
-      "is_signal": true
+      "title": "Senate funding fracas could imperil ROAD single-stairway progress",
+      "link": "https://www.housingwire.com/articles/senate-hud-single-stair/",
+      "published": "Wed, 09 Dec 2026 21:40:11 +0000",
+      "summary": "<p>The Senate's funding bill would block HUD from funding ROAD\u2019s single staircase provisions, with a potential shutdown looming</p>",
+      "is_signal": false
     },
     {
       "ticker": null,
       "company": null,
       "source": "HousingWire",
       "category": "broad",
-      "title": "HECM brokers have a quiet September. Rates and seasonality could keep it that way",
-      "link": "https://www.housingwire.com/articles/hecm-broker-endorsements-september-2026/",
-      "published": "Tue, 08 Dec 2026 19:45:03 +0000",
-      "summary": "<p>Leading broker Atlantic Avenue Mortgage posted 52 endorsements in September, below its 12-month average of 82</p>",
+      "title": "Social housing momentum grows, California makes another run",
+      "link": "https://www.housingwire.com/articles/social-housing-momentum-california/",
+      "published": "Wed, 09 Dec 2026 21:12:23 +0000",
+      "summary": "<p>Newsom vetoed a 2023 version over budget concerns, while a state social housing study is due by Dec. 31</p>",
       "is_signal": false
     },
     {
@@ -897,6 +897,17 @@
     {
       "ticker": null,
       "company": null,
+      "source": "New York Post",
+      "category": "broad",
+      "title": "City Council bill would block homeowners from merging 3 or more apartments into 1",
+      "link": "https://nypost.com/2026/12/08/real-estate/nyc-bill-would-ban-combining-3-or-more-apartments-into-1/",
+      "published": "2026-12-08T18:17:07Z",
+      "summary": "A proposed NYC law would restrict apartment combinations as smaller homes increasingly disappear from the city's housing market.",
+      "is_signal": false
+    },
+    {
+      "ticker": null,
+      "company": null,
       "source": "NerdWallet",
       "category": "broad",
       "title": "2027 Housing Market: Hope for a Rebound, Plan Around Reality",
@@ -926,6 +937,28 @@
       "published": "2026-11-28T06:15:29Z",
       "summary": "They intend to house-sit until they can afford to buy a home, saying it is \u2018short-term pain but long-term gain\u2019.",
       "is_signal": true
+    },
+    {
+      "ticker": null,
+      "company": null,
+      "source": "The Punch",
+      "category": "broad",
+      "title": "State police: Ex-LP presidential candidate hails Tinubu, N\u2019Assembly",
+      "link": "https://punchng.com/state-police-ex-lp-presidential-candidate-hails-tinubu-nassembly/",
+      "published": "2026-12-09T09:22:41Z",
+      "summary": "Ex-Labour Party presidential candidate Kennedy Ahanotu commends Tinubu and the National Assembly over the state police amendment, urging safeguards on abus\n\nRead More: https://punchng.com/state-police-ex-lp-presidential-candidate-hails-tinubu-nassembly/",
+      "is_signal": false
+    },
+    {
+      "ticker": null,
+      "company": null,
+      "source": "BBC News",
+      "category": "broad",
+      "title": "South Sudan candidate wants to pay presidential nomination fee in cows",
+      "link": "https://www.bbc.co.uk/news/articles/cmwy028ww2qvo",
+      "published": "2026-12-09T09:17:05Z",
+      "summary": "Independent candidate Tijwog Agwet asked the poll agency to reduce the nomination fees or accept cows instead.",
+      "is_signal": false
     }
   ],
   "weekly_report": null,
