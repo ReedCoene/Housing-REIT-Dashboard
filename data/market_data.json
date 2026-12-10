@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10T09:48:55.638568+00:00",
+  "last_updated": "2026-12-10T09:54:48.136011+00:00",
   "market_date": "December 10, 2026",
   "stocks": {
     "ESS": {
@@ -943,22 +943,11 @@
       "company": null,
       "source": "The Punch",
       "category": "broad",
-      "title": "State police: Ex-LP presidential candidate hails Tinubu, N\u2019Assembly",
-      "link": "https://punchng.com/state-police-ex-lp-presidential-candidate-hails-tinubu-nassembly/",
-      "published": "2026-12-09T09:22:41Z",
-      "summary": "Ex-Labour Party presidential candidate Kennedy Ahanotu commends Tinubu and the National Assembly over the state police amendment, urging safeguards on abus\n\nRead More: https://punchng.com/state-police-ex-lp-presidential-candidate-hails-tinubu-nassembly/",
-      "is_signal": false
-    },
-    {
-      "ticker": null,
-      "company": null,
-      "source": "BBC News",
-      "category": "broad",
-      "title": "South Sudan candidate wants to pay presidential nomination fee in cows",
-      "link": "https://www.bbc.co.uk/news/articles/cmwy028ww2qvo",
-      "published": "2026-12-09T09:17:05Z",
-      "summary": "Independent candidate Tijwog Agwet asked the poll agency to reduce the nomination fees or accept cows instead.",
-      "is_signal": false
+      "title": "South Sudan presidential hopeful offers cows to pay election nomination fee",
+      "link": "https://punchng.com/2331968-2/",
+      "published": "2026-12-09T09:52:13Z",
+      "summary": "South Sudan presidential hopeful offers cows to pay election nomination fee Gilbert Ekugbe A South Sudanese presidential hopeful, Tijwog Agwet, has asked the country\u2019s electoral commission to accept\u2026\n\nRead More: https://punchng.com/2331968-2/",
+      "is_signal": true
     }
   ],
   "weekly_report": null,
