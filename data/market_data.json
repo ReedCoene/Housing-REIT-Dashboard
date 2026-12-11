@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11T10:57:47.901828+00:00",
+  "last_updated": "2026-12-11T11:04:18.076147+00:00",
   "market_date": "December 11, 2026",
   "stocks": {
     "ESS": {
@@ -937,17 +937,6 @@
       "published": "2026-11-28T06:15:29Z",
       "summary": "They intend to house-sit until they can afford to buy a home, saying it is \u2018short-term pain but long-term gain\u2019.",
       "is_signal": true
-    },
-    {
-      "ticker": null,
-      "company": null,
-      "source": "Business Standard",
-      "category": "broad",
-      "title": "Signature Global wins bid for 190 acres land in Delhi for \u20b91,284 crore",
-      "link": "https://www.business-standard.com/companies/news/signature-global-wins-bid-for-190-acres-land-in-delhi-for-1-284-crore-126121000712_1.html",
-      "published": "2026-12-10T10:24:29Z",
-      "summary": "The developer plans mid-income housing projects across the West Delhi land parcels, with a potential saleable area of 13-14 million sq ft and estimated revenue of \u20b920,000-22,000 crore",
-      "is_signal": false
     }
   ],
   "weekly_report": null,
