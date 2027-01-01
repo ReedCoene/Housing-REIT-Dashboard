@@ -1,15 +1,15 @@
 {
-  "last_updated": "2026-12-31T01:52:37.174941+00:00",
-  "market_date": "December 31, 2026",
+  "last_updated": "2027-01-01T01:57:46.090318+00:00",
+  "market_date": "January 01, 2027",
   "stocks": {
     "ESS": {
       "name": "Essex Property Trust",
       "ticker": "ESS",
-      "price": 279.66,
-      "prev_close": 282.03,
-      "pct_change": -0.84,
-      "market_cap": 19019010048,
-      "dividend_yield": 3.7,
+      "price": 275.63,
+      "prev_close": 279.66,
+      "pct_change": -1.44,
+      "market_cap": 18747834368,
+      "dividend_yield": 3.76,
       "fifty_two_week_high": 303.35,
       "fifty_two_week_low": 238.46,
       "next_earnings": "2027-02-03"
@@ -17,11 +17,11 @@
     "MAA": {
       "name": "Mid-America Apartment",
       "ticker": "MAA",
-      "price": 121.98,
-      "prev_close": 123.13,
-      "pct_change": -0.93,
-      "market_cap": 14260082688,
-      "dividend_yield": 5.03,
+      "price": 119.91,
+      "prev_close": 121.98,
+      "pct_change": -1.7,
+      "market_cap": 14081697792,
+      "dividend_yield": 5.12,
       "fifty_two_week_high": 144.41,
       "fifty_two_week_low": 111.71,
       "next_earnings": "2027-02-03"
@@ -29,11 +29,11 @@
     "UDR": {
       "name": "UDR Inc",
       "ticker": "UDR",
-      "price": 38.3,
-      "prev_close": 38.62,
-      "pct_change": -0.83,
-      "market_cap": 13670157312,
-      "dividend_yield": 4.54,
+      "price": 37.66,
+      "prev_close": 38.3,
+      "pct_change": -1.67,
+      "market_cap": 13543111680,
+      "dividend_yield": 4.62,
       "fifty_two_week_high": 42.0,
       "fifty_two_week_low": 33.1,
       "next_earnings": "2027-02-10"
@@ -41,11 +41,11 @@
     "CPT": {
       "name": "Camden Property Trust",
       "ticker": "CPT",
-      "price": 100.92,
-      "prev_close": 101.97,
-      "pct_change": -1.03,
-      "market_cap": 9934917632,
-      "dividend_yield": 4.2,
+      "price": 99.28,
+      "prev_close": 100.92,
+      "pct_change": -1.63,
+      "market_cap": 9789816832,
+      "dividend_yield": 4.27,
       "fifty_two_week_high": 119.81,
       "fifty_two_week_low": 94.9,
       "next_earnings": "2027-02-04"
@@ -53,11 +53,11 @@
     "IRT": {
       "name": "Independence Realty Trust",
       "ticker": "IRT",
-      "price": 15.59,
-      "prev_close": 15.82,
-      "pct_change": -1.45,
-      "market_cap": 3721477120,
-      "dividend_yield": 4.62,
+      "price": 15.39,
+      "prev_close": 15.59,
+      "pct_change": -1.28,
+      "market_cap": 3648933632,
+      "dividend_yield": 4.68,
       "fifty_two_week_high": 17.7,
       "fifty_two_week_low": 14.33,
       "next_earnings": "2027-02-10"
@@ -65,11 +65,11 @@
     "AMH": {
       "name": "American Homes 4 Rent",
       "ticker": "AMH",
-      "price": 33.64,
-      "prev_close": 34.1,
-      "pct_change": -1.35,
-      "market_cap": 13557871616,
-      "dividend_yield": 3.92,
+      "price": 33.26,
+      "prev_close": 33.64,
+      "pct_change": -1.13,
+      "market_cap": 13378513920,
+      "dividend_yield": 3.97,
       "fifty_two_week_high": 35.07,
       "fifty_two_week_low": 27.22,
       "next_earnings": "2027-02-18"
@@ -77,11 +77,11 @@
     "INVH": {
       "name": "Invitation Homes",
       "ticker": "INVH",
-      "price": 27.53,
-      "prev_close": 27.82,
-      "pct_change": -1.04,
-      "market_cap": 15777418240,
-      "dividend_yield": 4.5,
+      "price": 27.28,
+      "prev_close": 27.53,
+      "pct_change": -0.91,
+      "market_cap": 15574994944,
+      "dividend_yield": 4.55,
       "fifty_two_week_high": 30.893,
       "fifty_two_week_low": 24.25,
       "next_earnings": "2027-02-17"
@@ -89,11 +89,11 @@
     "SUI": {
       "name": "Sun Communities",
       "ticker": "SUI",
-      "price": 123.47,
-      "prev_close": 124.83,
-      "pct_change": -1.09,
-      "market_cap": 15045614592,
-      "dividend_yield": 3.63,
+      "price": 121.24,
+      "prev_close": 123.47,
+      "pct_change": -1.81,
+      "market_cap": 14816034816,
+      "dividend_yield": 3.7,
       "fifty_two_week_high": 137.85,
       "fifty_two_week_low": 109.77,
       "next_earnings": "2027-02-23"
@@ -101,11 +101,11 @@
     "ELS": {
       "name": "Equity LifeStyle Properties",
       "ticker": "ELS",
-      "price": 63.18,
-      "prev_close": 63.78,
-      "pct_change": -0.94,
-      "market_cap": 12470342656,
-      "dividend_yield": 3.43,
+      "price": 61.97,
+      "prev_close": 63.18,
+      "pct_change": -1.92,
+      "market_cap": 12333504512,
+      "dividend_yield": 3.5,
       "fifty_two_week_high": 69.0,
       "fifty_two_week_low": 57.46,
       "next_earnings": "2027-01-27"
@@ -113,11 +113,11 @@
     "MRP": {
       "name": "MRP Group",
       "ticker": "MRP",
-      "price": 22.65,
-      "prev_close": 23.17,
-      "pct_change": -2.24,
-      "market_cap": 3648072704,
-      "dividend_yield": 14.13,
+      "price": 21.97,
+      "prev_close": 22.65,
+      "pct_change": -3.0,
+      "market_cap": 3677961472,
+      "dividend_yield": 14.57,
       "fifty_two_week_high": 32.595,
       "fifty_two_week_low": 21.07,
       "next_earnings": "2027-02-25"
@@ -125,11 +125,11 @@
     "NXRT": {
       "name": "NexPoint Residential Trust",
       "ticker": "NXRT",
-      "price": 15.93,
-      "prev_close": 16.19,
-      "pct_change": -1.61,
-      "market_cap": 817404224,
-      "dividend_yield": 13.31,
+      "price": 15.84,
+      "prev_close": 15.93,
+      "pct_change": -0.56,
+      "market_cap": 803471168,
+      "dividend_yield": 13.38,
       "fifty_two_week_high": 31.935,
       "fifty_two_week_low": 13.83,
       "next_earnings": "2027-02-23"
@@ -137,81 +137,92 @@
   },
   "top_gainers": [
     {
-      "name": "UDR Inc",
-      "ticker": "UDR",
-      "price": 38.3,
-      "prev_close": 38.62,
-      "pct_change": -0.83,
-      "market_cap": 13670157312,
-      "dividend_yield": 4.54,
-      "fifty_two_week_high": 42.0,
-      "fifty_two_week_low": 33.1,
-      "next_earnings": "2027-02-10"
-    },
-    {
-      "name": "Essex Property Trust",
-      "ticker": "ESS",
-      "price": 279.66,
-      "prev_close": 282.03,
-      "pct_change": -0.84,
-      "market_cap": 19019010048,
-      "dividend_yield": 3.7,
-      "fifty_two_week_high": 303.35,
-      "fifty_two_week_low": 238.46,
-      "next_earnings": "2027-02-03"
-    },
-    {
-      "name": "Mid-America Apartment",
-      "ticker": "MAA",
-      "price": 121.98,
-      "prev_close": 123.13,
-      "pct_change": -0.93,
-      "market_cap": 14260082688,
-      "dividend_yield": 5.03,
-      "fifty_two_week_high": 144.41,
-      "fifty_two_week_low": 111.71,
-      "next_earnings": "2027-02-03"
-    }
-  ],
-  "top_losers": [
-    {
-      "name": "Independence Realty Trust",
-      "ticker": "IRT",
-      "price": 15.59,
-      "prev_close": 15.82,
-      "pct_change": -1.45,
-      "market_cap": 3721477120,
-      "dividend_yield": 4.62,
-      "fifty_two_week_high": 17.7,
-      "fifty_two_week_low": 14.33,
-      "next_earnings": "2027-02-10"
-    },
-    {
       "name": "NexPoint Residential Trust",
       "ticker": "NXRT",
-      "price": 15.93,
-      "prev_close": 16.19,
-      "pct_change": -1.61,
-      "market_cap": 817404224,
-      "dividend_yield": 13.31,
+      "price": 15.84,
+      "prev_close": 15.93,
+      "pct_change": -0.56,
+      "market_cap": 803471168,
+      "dividend_yield": 13.38,
       "fifty_two_week_high": 31.935,
       "fifty_two_week_low": 13.83,
       "next_earnings": "2027-02-23"
     },
     {
+      "name": "Invitation Homes",
+      "ticker": "INVH",
+      "price": 27.28,
+      "prev_close": 27.53,
+      "pct_change": -0.91,
+      "market_cap": 15574994944,
+      "dividend_yield": 4.55,
+      "fifty_two_week_high": 30.893,
+      "fifty_two_week_low": 24.25,
+      "next_earnings": "2027-02-17"
+    },
+    {
+      "name": "American Homes 4 Rent",
+      "ticker": "AMH",
+      "price": 33.26,
+      "prev_close": 33.64,
+      "pct_change": -1.13,
+      "market_cap": 13378513920,
+      "dividend_yield": 3.97,
+      "fifty_two_week_high": 35.07,
+      "fifty_two_week_low": 27.22,
+      "next_earnings": "2027-02-18"
+    }
+  ],
+  "top_losers": [
+    {
+      "name": "Sun Communities",
+      "ticker": "SUI",
+      "price": 121.24,
+      "prev_close": 123.47,
+      "pct_change": -1.81,
+      "market_cap": 14816034816,
+      "dividend_yield": 3.7,
+      "fifty_two_week_high": 137.85,
+      "fifty_two_week_low": 109.77,
+      "next_earnings": "2027-02-23"
+    },
+    {
+      "name": "Equity LifeStyle Properties",
+      "ticker": "ELS",
+      "price": 61.97,
+      "prev_close": 63.18,
+      "pct_change": -1.92,
+      "market_cap": 12333504512,
+      "dividend_yield": 3.5,
+      "fifty_two_week_high": 69.0,
+      "fifty_two_week_low": 57.46,
+      "next_earnings": "2027-01-27"
+    },
+    {
       "name": "MRP Group",
       "ticker": "MRP",
-      "price": 22.65,
-      "prev_close": 23.17,
-      "pct_change": -2.24,
-      "market_cap": 3648072704,
-      "dividend_yield": 14.13,
+      "price": 21.97,
+      "prev_close": 22.65,
+      "pct_change": -3.0,
+      "market_cap": 3677961472,
+      "dividend_yield": 14.57,
       "fifty_two_week_high": 32.595,
       "fifty_two_week_low": 21.07,
       "next_earnings": "2027-02-25"
     }
   ],
   "news": [
+    {
+      "ticker": "EQR",
+      "company": "Equity Residential",
+      "source": "EQR",
+      "category": "reit",
+      "title": "These 3 Dividend Stocks Let Retirees Collect Rental Income Without Becoming Landlords",
+      "link": "https://247wallst.com/investing/2026/12/31/these-3-dividend-stocks-let-retirees-collect-rental-income-without-becoming-landlords/?.tsrc=rss",
+      "published": "Thu, 31 Dec 2026 12:17:09 +0000",
+      "summary": "One apartment REIT yields over 5% while another just merged two blue chips into an A-rated giant. Each landlord faces a different threat to your rent check, from a supply glut to integration risk to West Coast concentration.",
+      "is_signal": true
+    },
     {
       "ticker": "EQR",
       "company": "Equity Residential",
@@ -243,17 +254,6 @@
       "link": "https://finance.yahoo.com/real-estate/articles/citi-reveals-top-reit-stocks-205734138.html?.tsrc=rss",
       "published": "Wed, 23 Dec 2026 20:57:34 +0000",
       "summary": "Citi Bets Big on Welltower With a 15.9% Portfolio Allocation for 2027",
-      "is_signal": false
-    },
-    {
-      "ticker": "EQR",
-      "company": "Equity Residential",
-      "source": "EQR",
-      "category": "reit",
-      "title": "Is Vivmark Residential Stock Outperforming the S&P 500?",
-      "link": "https://www.barchart.com/story/news/9288318/is-vivmark-residential-stock-outperforming-the-s-p-500?.tsrc=rss",
-      "published": "Tue, 15 Dec 2026 12:51:26 +0000",
-      "summary": "Vivmark Residential has outperformed the broader market over the past year, while analysts remain moderately bullish on its prospects.",
       "is_signal": false
     },
     {
@@ -294,11 +294,11 @@
       "company": "AvalonBay Communities",
       "source": "AVB",
       "category": "reit",
-      "title": "Why Reddit (RDDT) Stock Is Up Today",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/why-reddit-rddt-stock-today-024500799.html?.tsrc=rss",
-      "published": "Mon, 17 Aug 2026 02:45:00 +0000",
-      "summary": "Shares of online community and discussion platform Reddit (NYSE:RDDT) jumped 13.8% in the morning session after S&amp;P Dow Jones Indices announced the social media company will join the S&amp;P 500, replacing AvalonBay Communities (NYSE: AVB), effective prior to the open on Tuesday, August 18.",
-      "is_signal": false
+      "title": "These 3 Dividend Stocks Let Retirees Collect Rental Income Without Becoming Landlords",
+      "link": "https://247wallst.com/investing/2026/12/31/these-3-dividend-stocks-let-retirees-collect-rental-income-without-becoming-landlords/?.tsrc=rss",
+      "published": "Thu, 31 Dec 2026 12:17:09 +0000",
+      "summary": "One apartment REIT yields over 5% while another just merged two blue chips into an A-rated giant. Each landlord faces a different threat to your rent check, from a supply glut to integration risk to West Coast concentration.",
+      "is_signal": true
     },
     {
       "ticker": "ESS",
@@ -393,6 +393,28 @@
       "company": "UDR Inc",
       "source": "UDR",
       "category": "reit",
+      "title": "UDR, Inc. Announces 223rd Consecutive Common Stock Dividend",
+      "link": "https://finance.yahoo.com/real-estate/articles/udr-inc-announces-223rd-consecutive-211600324.html?.tsrc=rss",
+      "published": "Thu, 31 Dec 2026 21:16:00 +0000",
+      "summary": "DENVER, December 31, 2026--UDR, Inc. (the \"Company\") (NYSE: UDR), a leading multifamily real estate investment trust, today announced that its Board of Directors declared regular monthly dividends on its common stock with record dates in January, February, and March 2027. These dividends amount to $\u2026",
+      "is_signal": true
+    },
+    {
+      "ticker": "UDR",
+      "company": "UDR Inc",
+      "source": "UDR",
+      "category": "reit",
+      "title": "A 67-Year-Old With $750,000 in Lincoln National, UDR and First Merchants Collects $2,868 a Month in Dividends. How Safe Is Each Check?",
+      "link": "https://www.tikr.com/blog/a-67-year-old-with-750000-in-lincoln-national-udr-and-first-merchants-collects-2804-a-month-in-dividends-how-safe-is-each-check?ref=yahoofinancedividend&tlnk=yf-261231-9489qhgc&.tsrc=rss",
+      "published": "Thu, 31 Dec 2026 12:32:43 +0000",
+      "summary": "Key TakeawaysA 67-year-old\u2019s $750,000, split evenly across Lincoln National, UDR and First Merchants, pays about $34,400 a year in dividends, or $2,868 a month. First Merchants\u2019 check is the one I\u2019d count on most, since it\u2019s well covered and still growing.",
+      "is_signal": true
+    },
+    {
+      "ticker": "UDR",
+      "company": "UDR Inc",
+      "source": "UDR",
+      "category": "reit",
       "title": "UDR (UDR) Stock May Be 39% Undervalued On Cash Flow",
       "link": "https://finance.yahoo.com/real-estate/articles/udr-udr-stock-may-39-190827104.html?.tsrc=rss",
       "published": "Mon, 28 Dec 2026 19:08:27 +0000",
@@ -411,25 +433,14 @@
       "is_signal": false
     },
     {
-      "ticker": "UDR",
-      "company": "UDR Inc",
-      "source": "UDR",
+      "ticker": "CPT",
+      "company": "Camden Property Trust",
+      "source": "CPT",
       "category": "reit",
-      "title": "Why Scotiabank Sees UDR (UDR) as Mispriced",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/why-scotiabank-sees-udr-udr-203310314.html?.tsrc=rss",
-      "published": "Sun, 27 Dec 2026 20:33:10 +0000",
-      "summary": "We just published a list of the 10 Best Monthly Dividend Stocks to Buy for $3,000 a Month in 2027 and UDR (NYSE:UDR) ranked 8th on this list. The Federal Reserve raised its benchmark rate by a quarter point to a range of 4% to 4.25% on December 9 and signaled that more increases are [\u2026]",
-      "is_signal": true
-    },
-    {
-      "ticker": "UDR",
-      "company": "UDR Inc",
-      "source": "UDR",
-      "category": "reit",
-      "title": "A $1,200,000 Portfolio in UDR, Lincoln National and KeyCorp Pays $54,213 a Year in Dividends. Here\u2019s What Happens if One Cuts",
-      "link": "https://www.tikr.com/blog/a-1200000-portfolio-in-udr-lincoln-national-and-keycorp-pays-55530-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261226-cvxxw3hv&.tsrc=rss",
-      "published": "Sat, 26 Dec 2026 18:32:30 +0000",
-      "summary": "Key TakeawaysA $1. 2 million portfolio split evenly across UDR, Lincoln National and KeyCorp pays about $54,200 a year in dividends, or about $4,520 a month.",
+      "title": "A $1,500,000 Portfolio in Camden Property Trust, STAG Industrial and First American Financial Pays $63,251 a Year in Dividends. Here\u2019s What Happens if One Cuts",
+      "link": "https://www.tikr.com/blog/a-1500000-portfolio-in-camden-property-trust-stag-industrial-and-first-american-financial-pays-61611-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261231-vmp89r76&.tsrc=rss",
+      "published": "Thu, 31 Dec 2026 13:32:33 +0000",
+      "summary": "Key TakeawaysA hypothetical $1,500,000 portfolio split evenly across Camden Property Trust, STAG Industrial and First American Financial pays about $63,300 a year in dividends, or about $5,270 a month. First American Financial\u2019s dividend has the most coverage of the three, at 36% of normalized EPS i\u2026",
       "is_signal": true
     },
     {
@@ -464,17 +475,6 @@
       "published": "Mon, 28 Dec 2026 18:32:53 +0000",
       "summary": "Key TakeawaysA hypothetical $300,000 portfolio split evenly across Paychex, Spire and Camden Property Trust pays about $1,050 a month in dividends at today\u2019s prices, a 4. 2% yield.",
       "is_signal": true
-    },
-    {
-      "ticker": "CPT",
-      "company": "Camden Property Trust",
-      "source": "CPT",
-      "category": "reit",
-      "title": "Is Camden Property Stock Underperforming the S&P 500?",
-      "link": "https://www.barchart.com/story/news/9425455/is-camden-property-stock-underperforming-the-s-p-500?.tsrc=rss",
-      "published": "Thu, 24 Dec 2026 11:35:45 +0000",
-      "summary": "Camden Property Trust has significantly underperformed the S&amp;P 500 over the past year, yet analysts remain cautiously optimistic about the stock\u2019s prospects.",
-      "is_signal": false
     },
     {
       "ticker": "IRT",
@@ -525,6 +525,28 @@
       "company": "American Homes 4 Rent",
       "source": "AMH",
       "category": "reit",
+      "title": "Are Options Traders Betting on a Big Move in American Homes 4 Rent Stock?",
+      "link": "https://finance.yahoo.com/markets/options/articles/options-traders-betting-big-move-185200087.html?.tsrc=rss",
+      "published": "Thu, 31 Dec 2026 18:52:00 +0000",
+      "summary": "Investors need to pay close attention to AMH stock based on the movements in the options market lately.",
+      "is_signal": false
+    },
+    {
+      "ticker": "AMH",
+      "company": "American Homes 4 Rent",
+      "source": "AMH",
+      "category": "reit",
+      "title": "A $600,000 Portfolio in H&R Block, American Homes 4 Rent and Associated Banc-Corp Pays $23,908 a Year in Dividends. Here\u2019s What Happens if One Cuts",
+      "link": "https://www.tikr.com/blog/a-600000-portfolio-in-hr-block-american-homes-4-rent-and-associated-banc-corp-pays-23212-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261231-35qm79fg&.tsrc=rss",
+      "published": "Thu, 31 Dec 2026 17:02:34 +0000",
+      "summary": "Key TakeawaysA $600,000 portfolio split evenly across H&amp;R Block, American Homes 4 Rent and Associated Banc-Corp pays about $23,900 a year in dividends at today\u2019s prices, a 4. 0% yield.",
+      "is_signal": true
+    },
+    {
+      "ticker": "AMH",
+      "company": "American Homes 4 Rent",
+      "source": "AMH",
+      "category": "reit",
       "title": "A $1,200,000 Portfolio in American Homes 4 Rent, Ingredion and Associated Banc-Corp Pays $46,056 a Year in Dividends. Here\u2019s What Happens if One Cuts",
       "link": "https://www.tikr.com/blog/a-1200000-portfolio-in-american-homes-4-rent-ingredion-and-associated-banc-corp-pays-47368-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261228-9vfvh38x&.tsrc=rss",
       "published": "Mon, 28 Dec 2026 19:02:50 +0000",
@@ -540,28 +562,6 @@
       "link": "https://www.tikr.com/blog/a-65-year-old-with-1250000-in-dominion-american-homes-4-rent-and-ingredion-collects-4169-a-month-in-dividends-how-safe-is-each-check?ref=yahoofinancedividend&tlnk=yf-261227-xq7fx3p4&.tsrc=rss",
       "published": "Sun, 27 Dec 2026 18:33:15 +0000",
       "summary": "Key TakeawaysA hypothetical $1,250,000 portfolio split evenly across Dominion Energy, American Homes 4 Rent and Ingredion pays about $48,500 a year in dividends at today\u2019s prices, a 3. 9% yield.",
-      "is_signal": true
-    },
-    {
-      "ticker": "AMH",
-      "company": "American Homes 4 Rent",
-      "source": "AMH",
-      "category": "reit",
-      "title": "An $850,000 Portfolio in U.S. Bancorp, Dominion and American Homes 4 Rent Pays $33,637 a Year in Dividends. Here\u2019s What Happens if One Cuts",
-      "link": "https://www.tikr.com/blog/an-850000-portfolio-in-u-s-bancorp-dominion-and-american-homes-4-rent-pays-34508-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261226-r9h49h2c&.tsrc=rss",
-      "published": "Sat, 26 Dec 2026 21:32:30 +0000",
-      "summary": "Key TakeawaysA hypothetical $850,000 portfolio split evenly across U. S.",
-      "is_signal": true
-    },
-    {
-      "ticker": "AMH",
-      "company": "American Homes 4 Rent",
-      "source": "AMH",
-      "category": "reit",
-      "title": "A $1,200,000 Portfolio in American Homes 4 Rent, Associated Banc-Corp and Kinder Morgan Pays $46,411 a Year in Dividends. Here\u2019s What Happens if One Cuts",
-      "link": "https://www.tikr.com/blog/a-1200000-portfolio-in-american-homes-4-rent-associated-banc-corp-and-kinder-morgan-pays-46938-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261218-cj359pcg&.tsrc=rss",
-      "published": "Fri, 18 Dec 2026 21:37:18 +0000",
-      "summary": "Key TakeawaysA $1,200,000 portfolio split evenly across American Homes 4 Rent, Associated Banc-Corp and Kinder Morgan pays about $46,400 a year in dividends at today\u2019s prices, a 3. 9% yield.",
       "is_signal": true
     },
     {
@@ -789,54 +789,54 @@
       "company": null,
       "source": "HousingWire",
       "category": "broad",
+      "title": "HousingWire 2027 housing market forecast:\u00a0Chaotic variables contribute to market instability",
+      "link": "https://www.housingwire.com/articles/2027-housing-forecast-rates/",
+      "published": "Thu, 31 Dec 2026 11:00:00 +0000",
+      "summary": "<p>Outlook calls for mortgage rates between 6.65% and 7.75% amid Fed inflation concerns</p>",
+      "is_signal": true
+    },
+    {
+      "ticker": null,
+      "company": null,
+      "source": "HousingWire",
+      "category": "broad",
+      "title": "Growth is getting more selective: Why builders are thinking market by market, project by project",
+      "link": "https://www.housingwire.com/articles/homebuilder-growth-2027-selective/",
+      "published": "Thu, 31 Dec 2026 08:00:00 +0000",
+      "summary": "<p>An uneven new-home market is reshaping capital allocation strategies as builders evaluate the economics of individual growth opportunities</p>",
+      "is_signal": false
+    },
+    {
+      "ticker": null,
+      "company": null,
+      "source": "HousingWire",
+      "category": "broad",
+      "title": "When standing inventory puts the next start on hold",
+      "link": "https://www.housingwire.com/articles/standing-inventory-management-builders/",
+      "published": "Thu, 31 Dec 2026 08:00:00 +0000",
+      "summary": "<p>New Home Star\u2019s Keith McKinney on how builders can spot homes at risk of sitting and make better pricing, marketing and sales decisions</p>",
+      "is_signal": false
+    },
+    {
+      "ticker": null,
+      "company": null,
+      "source": "HousingWire",
+      "category": "broad",
+      "title": "Why mortgage AI needs a better way to check its work",
+      "link": "https://www.housingwire.com/articles/mortgage-ai-work-validation/",
+      "published": "Thu, 31 Dec 2026 08:00:00 +0000",
+      "summary": "<p>The column points to machine-checked math and argues mortgages need fast, unambiguous feedback loops</p>",
+      "is_signal": false
+    },
+    {
+      "ticker": null,
+      "company": null,
+      "source": "HousingWire",
+      "category": "broad",
       "title": "Which private homebuilders could still attract M&A in 2027?",
       "link": "https://www.housingwire.com/articles/homebuilder-ma-2027-exceptions/",
       "published": "Wed, 30 Dec 2026 21:48:35 +0000",
       "summary": "<p>Acres data ranks 30 private builders by lots, yield, concentration, and ownership as buyers weigh valuation risk</p>",
-      "is_signal": false
-    },
-    {
-      "ticker": null,
-      "company": null,
-      "source": "HousingWire",
-      "category": "broad",
-      "title": "3 engineers bet their microfactories will cut build-cycle times, costs",
-      "link": "https://www.housingwire.com/articles/slab-to-ridge-industrialized-construction/",
-      "published": "Wed, 30 Dec 2026 20:06:09 +0000",
-      "summary": "<p>Slab To Ridge founders model 7 weeks saved and at least $5,000 per home in reduced carrying and general conditions</p>",
-      "is_signal": false
-    },
-    {
-      "ticker": null,
-      "company": null,
-      "source": "HousingWire",
-      "category": "broad",
-      "title": "bevri.ai launches AI-enabled loan origination system",
-      "link": "https://www.housingwire.com/articles/bevri-ai-los-launch/",
-      "published": "Wed, 30 Dec 2026 14:00:00 +0000",
-      "summary": "<p>Platform has been in \u2018soft launch\u2019 mode since August, with 4,000 loan officers actively using it</p>",
-      "is_signal": false
-    },
-    {
-      "ticker": null,
-      "company": null,
-      "source": "HousingWire",
-      "category": "broad",
-      "title": "NYC\u2019s homebuilding boom is real. So far, it\u2019s mostly on paper",
-      "link": "https://www.housingwire.com/articles/nycs-homebuilding-boom-is-real-so-far-its-mostly-on-paper/",
-      "published": "Wed, 30 Dec 2026 13:59:58 +0000",
-      "summary": "<p>Why a rush of new plans hasn't meant more finished homes, at least not yet</p>",
-      "is_signal": false
-    },
-    {
-      "ticker": null,
-      "company": null,
-      "source": "HousingWire",
-      "category": "broad",
-      "title": "2027 is a tipping point: how builders should triage problem deals",
-      "link": "https://www.housingwire.com/articles/builders-problem-projects-2027/",
-      "published": "Wed, 30 Dec 2026 12:31:29 +0000",
-      "summary": "<p>Mark to market in 2027: Scott Cox's builder guide to basis and incentives</p>",
       "is_signal": false
     },
     {
@@ -892,6 +892,17 @@
       "link": "https://www.reit.com/news/videos/despite-rising-rates-reits-took-more-debt-2013",
       "published": "Thu, 16 Jan 2014 12:00:00 +0000",
       "summary": "<div class=\"paragraph paragraph--image paragraph--image--teaser paragraph--type--image paragraph--id--11915 paragraph--view-mode--teaser\">\n            \n\n      <figure class=\"media media--type-image media--view-mode-teaser\">\n  \n  \n      \n  <div class=\"field field--name-field-media-image field--type-i\u2026",
+      "is_signal": false
+    },
+    {
+      "ticker": null,
+      "company": null,
+      "source": "Sfstandard.com",
+      "category": "broad",
+      "title": "San Francisco housing market #1 in US home prices, appreciation in 2026",
+      "link": "https://sfstandard.com/2026/12/30/san-francisco-housing-vs-the-nation/",
+      "published": "2026-12-30T18:04:30Z",
+      "summary": "The city defied the national real estate slump to top price growth and overbidding this year.",
       "is_signal": false
     },
     {
@@ -974,12 +985,23 @@
     {
       "ticker": null,
       "company": null,
-      "source": "New York Post",
+      "source": "The Punch",
       "category": "broad",
-      "title": "\u2018Extremely rare\u2019 storm barreling toward Southern California threatens to ruin New Year\u2019s Eve",
-      "link": "https://nypost.com/2026/12/29/us-news/california-storm-threatens-nye-washout-as-atmospheric-river-rolls-in/",
-      "published": "2026-12-30T01:05:00Z",
-      "summary": "An atmospheric river could dampen New Year\u2019s festivities across Southern California with a storm featuring torrential downpours, 60 mph gusts and even tornadoes.",
+      "title": "Tackle petrol affordability challenges, marketers tell Tinubu",
+      "link": "https://punchng.com/tackle-petrol-affordability-challenges-marketers-tell-tinubu/",
+      "published": "2026-12-31T01:20:33Z",
+      "summary": "PETROAN urges President Tinubu to address petrol affordability and crude oil theft despite gains in refining and production under his reforms.\n\nRead More: https://punchng.com/tackle-petrol-affordability-challenges-marketers-tell-tinubu/",
+      "is_signal": true
+    },
+    {
+      "ticker": null,
+      "company": null,
+      "source": "Common Dreams",
+      "category": "broad",
+      "title": "'Blatantly Ignoring' Scientists and Locals, Trump Interior OKs Mining Near Boundary Waters",
+      "link": "https://www.commondreams.org/news/mining-in-the-boundary-waters",
+      "published": "2026-12-31T01:03:11Z",
+      "summary": "Environmentalists in Minnesota and beyond excoriated US President Donald Trump's administration on Wednesday for reinstating a pair of \"expired, unlawful\" mining leases for public lands in the watershed of the Boundary Waters Canoe Area Wilderness.The US Depa\u2026",
       "is_signal": false
     }
   ],
