@@ -1,15 +1,15 @@
 {
-  "last_updated": "2027-01-01T02:01:44.886691+00:00",
-  "market_date": "January 01, 2027",
+  "last_updated": "2027-01-02T02:04:28.143615+00:00",
+  "market_date": "January 02, 2027",
   "stocks": {
     "ESS": {
       "name": "Essex Property Trust",
       "ticker": "ESS",
-      "price": 275.63,
-      "prev_close": 279.66,
-      "pct_change": -1.44,
+      "price": 271.7,
+      "prev_close": 275.63,
+      "pct_change": -1.43,
       "market_cap": 18747834368,
-      "dividend_yield": 3.76,
+      "dividend_yield": 3.81,
       "fifty_two_week_high": 303.35,
       "fifty_two_week_low": 238.46,
       "next_earnings": "2027-02-03"
@@ -17,11 +17,11 @@
     "MAA": {
       "name": "Mid-America Apartment",
       "ticker": "MAA",
-      "price": 119.91,
-      "prev_close": 121.98,
-      "pct_change": -1.7,
+      "price": 118.41,
+      "prev_close": 119.91,
+      "pct_change": -1.25,
       "market_cap": 14081697792,
-      "dividend_yield": 5.12,
+      "dividend_yield": 5.19,
       "fifty_two_week_high": 144.41,
       "fifty_two_week_low": 111.71,
       "next_earnings": "2027-02-03"
@@ -29,11 +29,11 @@
     "UDR": {
       "name": "UDR Inc",
       "ticker": "UDR",
-      "price": 37.66,
-      "prev_close": 38.3,
-      "pct_change": -1.67,
+      "price": 37.31,
+      "prev_close": 37.66,
+      "pct_change": -0.93,
       "market_cap": 13543111680,
-      "dividend_yield": 4.62,
+      "dividend_yield": 4.66,
       "fifty_two_week_high": 42.0,
       "fifty_two_week_low": 33.1,
       "next_earnings": "2027-02-10"
@@ -41,11 +41,11 @@
     "CPT": {
       "name": "Camden Property Trust",
       "ticker": "CPT",
-      "price": 99.28,
-      "prev_close": 100.92,
-      "pct_change": -1.63,
+      "price": 97.83,
+      "prev_close": 99.28,
+      "pct_change": -1.46,
       "market_cap": 9789816832,
-      "dividend_yield": 4.27,
+      "dividend_yield": 4.33,
       "fifty_two_week_high": 119.81,
       "fifty_two_week_low": 94.9,
       "next_earnings": "2027-02-04"
@@ -53,11 +53,11 @@
     "IRT": {
       "name": "Independence Realty Trust",
       "ticker": "IRT",
-      "price": 15.39,
-      "prev_close": 15.59,
-      "pct_change": -1.28,
+      "price": 15.09,
+      "prev_close": 15.39,
+      "pct_change": -1.95,
       "market_cap": 3648933632,
-      "dividend_yield": 4.68,
+      "dividend_yield": 4.77,
       "fifty_two_week_high": 17.7,
       "fifty_two_week_low": 14.33,
       "next_earnings": "2027-02-10"
@@ -65,11 +65,11 @@
     "AMH": {
       "name": "American Homes 4 Rent",
       "ticker": "AMH",
-      "price": 33.26,
-      "prev_close": 33.64,
-      "pct_change": -1.13,
+      "price": 32.82,
+      "prev_close": 33.26,
+      "pct_change": -1.32,
       "market_cap": 13378513920,
-      "dividend_yield": 3.97,
+      "dividend_yield": 4.02,
       "fifty_two_week_high": 35.07,
       "fifty_two_week_low": 27.22,
       "next_earnings": "2027-02-18"
@@ -77,11 +77,11 @@
     "INVH": {
       "name": "Invitation Homes",
       "ticker": "INVH",
-      "price": 27.28,
-      "prev_close": 27.53,
-      "pct_change": -0.91,
+      "price": 26.93,
+      "prev_close": 27.28,
+      "pct_change": -1.28,
       "market_cap": 15574994944,
-      "dividend_yield": 4.55,
+      "dividend_yield": 4.6,
       "fifty_two_week_high": 30.893,
       "fifty_two_week_low": 24.25,
       "next_earnings": "2027-02-17"
@@ -89,11 +89,11 @@
     "SUI": {
       "name": "Sun Communities",
       "ticker": "SUI",
-      "price": 121.24,
-      "prev_close": 123.47,
-      "pct_change": -1.81,
+      "price": 119.39,
+      "prev_close": 120.12,
+      "pct_change": -0.61,
       "market_cap": 14816034816,
-      "dividend_yield": 3.7,
+      "dividend_yield": 3.75,
       "fifty_two_week_high": 137.85,
       "fifty_two_week_low": 109.77,
       "next_earnings": "2027-02-23"
@@ -101,11 +101,11 @@
     "ELS": {
       "name": "Equity LifeStyle Properties",
       "ticker": "ELS",
-      "price": 61.97,
-      "prev_close": 63.18,
-      "pct_change": -1.92,
+      "price": 61.29,
+      "prev_close": 61.97,
+      "pct_change": -1.1,
       "market_cap": 12333504512,
-      "dividend_yield": 3.5,
+      "dividend_yield": 3.54,
       "fifty_two_week_high": 69.0,
       "fifty_two_week_low": 57.46,
       "next_earnings": "2027-01-27"
@@ -113,11 +113,11 @@
     "MRP": {
       "name": "MRP Group",
       "ticker": "MRP",
-      "price": 21.97,
-      "prev_close": 22.65,
-      "pct_change": -3.0,
+      "price": 22.15,
+      "prev_close": 21.97,
+      "pct_change": 0.82,
       "market_cap": 3677961472,
-      "dividend_yield": 14.57,
+      "dividend_yield": 14.45,
       "fifty_two_week_high": 32.595,
       "fifty_two_week_low": 21.07,
       "next_earnings": "2027-02-25"
@@ -125,11 +125,11 @@
     "NXRT": {
       "name": "NexPoint Residential Trust",
       "ticker": "NXRT",
-      "price": 15.84,
-      "prev_close": 15.93,
-      "pct_change": -0.56,
+      "price": 15.57,
+      "prev_close": 15.84,
+      "pct_change": -1.7,
       "market_cap": 803471168,
-      "dividend_yield": 13.38,
+      "dividend_yield": 13.62,
       "fifty_two_week_high": 31.935,
       "fifty_two_week_low": 13.83,
       "next_earnings": "2027-02-23"
@@ -137,78 +137,78 @@
   },
   "top_gainers": [
     {
-      "name": "NexPoint Residential Trust",
-      "ticker": "NXRT",
-      "price": 15.84,
-      "prev_close": 15.93,
-      "pct_change": -0.56,
-      "market_cap": 803471168,
-      "dividend_yield": 13.38,
-      "fifty_two_week_high": 31.935,
-      "fifty_two_week_low": 13.83,
-      "next_earnings": "2027-02-23"
+      "name": "MRP Group",
+      "ticker": "MRP",
+      "price": 22.15,
+      "prev_close": 21.97,
+      "pct_change": 0.82,
+      "market_cap": 3677961472,
+      "dividend_yield": 14.45,
+      "fifty_two_week_high": 32.595,
+      "fifty_two_week_low": 21.07,
+      "next_earnings": "2027-02-25"
     },
-    {
-      "name": "Invitation Homes",
-      "ticker": "INVH",
-      "price": 27.28,
-      "prev_close": 27.53,
-      "pct_change": -0.91,
-      "market_cap": 15574994944,
-      "dividend_yield": 4.55,
-      "fifty_two_week_high": 30.893,
-      "fifty_two_week_low": 24.25,
-      "next_earnings": "2027-02-17"
-    },
-    {
-      "name": "American Homes 4 Rent",
-      "ticker": "AMH",
-      "price": 33.26,
-      "prev_close": 33.64,
-      "pct_change": -1.13,
-      "market_cap": 13378513920,
-      "dividend_yield": 3.97,
-      "fifty_two_week_high": 35.07,
-      "fifty_two_week_low": 27.22,
-      "next_earnings": "2027-02-18"
-    }
-  ],
-  "top_losers": [
     {
       "name": "Sun Communities",
       "ticker": "SUI",
-      "price": 121.24,
-      "prev_close": 123.47,
-      "pct_change": -1.81,
+      "price": 119.39,
+      "prev_close": 120.12,
+      "pct_change": -0.61,
       "market_cap": 14816034816,
-      "dividend_yield": 3.7,
+      "dividend_yield": 3.75,
       "fifty_two_week_high": 137.85,
       "fifty_two_week_low": 109.77,
       "next_earnings": "2027-02-23"
     },
     {
-      "name": "Equity LifeStyle Properties",
-      "ticker": "ELS",
-      "price": 61.97,
-      "prev_close": 63.18,
-      "pct_change": -1.92,
-      "market_cap": 12333504512,
-      "dividend_yield": 3.5,
-      "fifty_two_week_high": 69.0,
-      "fifty_two_week_low": 57.46,
-      "next_earnings": "2027-01-27"
+      "name": "UDR Inc",
+      "ticker": "UDR",
+      "price": 37.31,
+      "prev_close": 37.66,
+      "pct_change": -0.93,
+      "market_cap": 13543111680,
+      "dividend_yield": 4.66,
+      "fifty_two_week_high": 42.0,
+      "fifty_two_week_low": 33.1,
+      "next_earnings": "2027-02-10"
+    }
+  ],
+  "top_losers": [
+    {
+      "name": "Camden Property Trust",
+      "ticker": "CPT",
+      "price": 97.83,
+      "prev_close": 99.28,
+      "pct_change": -1.46,
+      "market_cap": 9789816832,
+      "dividend_yield": 4.33,
+      "fifty_two_week_high": 119.81,
+      "fifty_two_week_low": 94.9,
+      "next_earnings": "2027-02-04"
     },
     {
-      "name": "MRP Group",
-      "ticker": "MRP",
-      "price": 21.97,
-      "prev_close": 22.65,
-      "pct_change": -3.0,
-      "market_cap": 3677961472,
-      "dividend_yield": 14.57,
-      "fifty_two_week_high": 32.595,
-      "fifty_two_week_low": 21.07,
-      "next_earnings": "2027-02-25"
+      "name": "NexPoint Residential Trust",
+      "ticker": "NXRT",
+      "price": 15.57,
+      "prev_close": 15.84,
+      "pct_change": -1.7,
+      "market_cap": 803471168,
+      "dividend_yield": 13.62,
+      "fifty_two_week_high": 31.935,
+      "fifty_two_week_low": 13.83,
+      "next_earnings": "2027-02-23"
+    },
+    {
+      "name": "Independence Realty Trust",
+      "ticker": "IRT",
+      "price": 15.09,
+      "prev_close": 15.39,
+      "pct_change": -1.95,
+      "market_cap": 3648933632,
+      "dividend_yield": 4.77,
+      "fifty_two_week_high": 17.7,
+      "fifty_two_week_low": 14.33,
+      "next_earnings": "2027-02-10"
     }
   ],
   "news": [
@@ -371,10 +371,10 @@
       "company": "Mid-America Apartment",
       "source": "MAA",
       "category": "reit",
-      "title": "MAA Announces Increase to Quarterly Common Dividend",
-      "link": "https://finance.yahoo.com/real-estate/articles/maa-announces-increase-quarterly-common-211500634.html?.tsrc=rss",
-      "published": "Tue, 08 Dec 2026 21:15:00 +0000",
-      "summary": "Mid-America Apartment Communities, Inc., or MAA (NYSE: MAA), today announced that its board of directors approved a quarterly dividend payment of $1.535 per share of common stock to be paid on January 29, 2027, to shareholders of record on January 15, 2027.",
+      "title": "Mid-America Apartment's Refinancing Challenges Could Impact Bottom-Line, BofA Says in Downgrade",
+      "link": "https://finance.yahoo.com/real-estate/articles/mid-america-apartment-apos-refinancing-203522984.html?.tsrc=rss",
+      "published": "Mon, 30 Nov 2026 20:35:22 +0000",
+      "summary": "Mid-America Apartment Communities' (MAA) refinancing headwinds could offset its improving fundamenta",
       "is_signal": true
     },
     {
@@ -382,10 +382,21 @@
       "company": "Mid-America Apartment",
       "source": "MAA",
       "category": "reit",
-      "title": "Mid-America Apartment's Refinancing Challenges Could Impact Bottom-Line, BofA Says in Downgrade",
-      "link": "https://finance.yahoo.com/real-estate/articles/mid-america-apartment-apos-refinancing-203522984.html?.tsrc=rss",
-      "published": "Mon, 30 Nov 2026 20:35:22 +0000",
-      "summary": "Mid-America Apartment Communities' (MAA) refinancing headwinds could offset its improving fundamenta",
+      "title": "Mid-America Apartment Communities (MAA) Stock May Be 40% Cheap On Cash Flow",
+      "link": "https://finance.yahoo.com/real-estate/articles/mid-america-apartment-communities-maa-080841643.html?.tsrc=rss",
+      "published": "Sat, 28 Nov 2026 08:08:41 +0000",
+      "summary": "Mid-America Apartment Communities has seen a mixed share price record, and the question now is whether the current US$117.49 level is properly anchored in the cash it can generate for investors over time. With a Discounted Cash Flow (DCF) estimate available, the focus turns to how that cash flow pro\u2026",
+      "is_signal": false
+    },
+    {
+      "ticker": "UDR",
+      "company": "UDR Inc",
+      "source": "UDR",
+      "category": "reit",
+      "title": "An $850,000 Portfolio in KeyCorp, Lincoln National and UDR Pays $39,459 a Year in Dividends. Here\u2019s What Happens if One Cuts",
+      "link": "https://www.tikr.com/blog/an-850000-portfolio-in-keycorp-lincoln-national-and-udr-pays-38330-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-270101-3x5wc3f5&.tsrc=rss",
+      "published": "Fri, 01 Jan 2027 11:32:31 +0000",
+      "summary": "Key TakeawaysA hypothetical $850,000 portfolio split evenly across KeyCorp, Lincoln National and UDR pays $39,459 a year in dividends at today\u2019s prices, or about $3,290 a month. Each stock yields 4.",
       "is_signal": true
     },
     {
@@ -419,17 +430,6 @@
       "link": "https://finance.yahoo.com/real-estate/articles/udr-udr-stock-may-39-190827104.html?.tsrc=rss",
       "published": "Mon, 28 Dec 2026 19:08:27 +0000",
       "summary": "UDR has delivered mixed share-price results, with short term gains sitting alongside a longer stretch of weaker performance, which puts the focus squarely on what investors are paying for its future cash flows. With the stock last closing at US$38.71, the key issue is how that price lines up with th\u2026",
-      "is_signal": false
-    },
-    {
-      "ticker": "UDR",
-      "company": "UDR Inc",
-      "source": "UDR",
-      "category": "reit",
-      "title": "UDR (UDR) Could Be 4% Undervalued Following Its Recent Share Price Rebound",
-      "link": "https://finance.yahoo.com/real-estate/articles/udr-udr-could-4-undervalued-180541812.html?.tsrc=rss",
-      "published": "Mon, 28 Dec 2026 18:05:41 +0000",
-      "summary": "UDR (UDR) has attracted fresh attention after recent share price gains, with the stock up 1.9% over the past day and about 5% over the past month as investors reassess this multifamily REIT. That recent move in UDR\u2019s share price comes on top of a 14.0% 90 day share price return and a 10.8% 1 year to\u2026",
       "is_signal": false
     },
     {
@@ -492,17 +492,6 @@
       "company": "Independence Realty Trust",
       "source": "IRT",
       "category": "reit",
-      "title": "Centerspace Announces Anticipated Closing Date of Merger with Independence Realty Trust; Declares Dividend in Connection with Pending Merger",
-      "link": "https://finance.yahoo.com/real-estate/articles/centerspace-announces-anticipated-closing-date-180500064.html?.tsrc=rss",
-      "published": "Thu, 24 Dec 2026 18:05:00 +0000",
-      "summary": "Centerspace (NYSE: CSR) announced today that it expects its previously announced merger (the \"Merger\") with Independence Realty Trust, Inc. (NYSE: IRT) (\"IRT\") to be completed on, or about, January 4, 2027, after market close, subject to the satisfaction or waiver of the remaining customary closing \u2026",
-      "is_signal": true
-    },
-    {
-      "ticker": "IRT",
-      "company": "Independence Realty Trust",
-      "source": "IRT",
-      "category": "reit",
       "title": "Independence Realty Trust Declares Fourth Quarter 2026 Dividend",
       "link": "https://finance.yahoo.com/real-estate/articles/independence-realty-trust-declares-fourth-130000013.html?.tsrc=rss",
       "published": "Fri, 18 Dec 2026 13:00:00 +0000",
@@ -518,6 +507,28 @@
       "link": "https://www.fool.com/earnings/takeaways/2026/12/14/independence-realty-3-key-takeaways-for-long-term-investors/?.tsrc=rss",
       "published": "Tue, 15 Dec 2026 01:01:02 +0000",
       "summary": "Winter leasing is being used to fill units now so rent increases can follow in 2027.",
+      "is_signal": true
+    },
+    {
+      "ticker": "IRT",
+      "company": "Independence Realty Trust",
+      "source": "IRT",
+      "category": "reit",
+      "title": "Independence Realty Trust (IRT) Stock Looks Below Fair Value On Cash Flow",
+      "link": "https://finance.yahoo.com/real-estate/articles/independence-realty-trust-irt-stock-091322869.html?.tsrc=rss",
+      "published": "Wed, 09 Dec 2026 09:13:22 +0000",
+      "summary": "Independence Realty Trust has had a choppy run over the past few years, and that history puts extra focus on whether the current share price lines up with the cash the real estate investment trust can generate. With the stock last closing at US$14.93, the key issue for investors is how that market t\u2026",
+      "is_signal": true
+    },
+    {
+      "ticker": "AMH",
+      "company": "American Homes 4 Rent",
+      "source": "AMH",
+      "category": "reit",
+      "title": "A 72-Year-Old With $350,000 in Dominion, H&R Block and American Homes 4 Rent Collects $1,169 a Month in Dividends. How Safe Is Each Check?",
+      "link": "https://www.tikr.com/blog/a-72-year-old-with-350000-in-dominion-hr-block-and-american-homes-4-rent-collects-1139-a-month-in-dividends-how-safe-is-each-check?ref=yahoofinancedividend&tlnk=yf-270101-wgqj89fv&.tsrc=rss",
+      "published": "Fri, 01 Jan 2027 12:32:45 +0000",
+      "summary": "Key TakeawaysA $350,000 portfolio split evenly across Dominion Energy, H&amp;R Block and American Homes 4 Rent pays about $14,000 a year in dividends at today\u2019s prices, a 4. 0% yield.",
       "is_signal": true
     },
     {
@@ -551,17 +562,6 @@
       "link": "https://www.tikr.com/blog/a-1200000-portfolio-in-american-homes-4-rent-ingredion-and-associated-banc-corp-pays-47368-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261228-9vfvh38x&.tsrc=rss",
       "published": "Mon, 28 Dec 2026 19:02:50 +0000",
       "summary": "Key TakeawaysA hypothetical $1,200,000 portfolio split evenly across American Homes 4 Rent, Ingredion and Associated Banc-Corp pays about $46,100 a year in dividends at today\u2019s prices, or about $3,840 a month. American Homes 4 Rent is the least covered of the three, paying out 71% of its fiscal 2025\u2026",
-      "is_signal": true
-    },
-    {
-      "ticker": "AMH",
-      "company": "American Homes 4 Rent",
-      "source": "AMH",
-      "category": "reit",
-      "title": "A 65-Year-Old With $1,250,000 in Dominion, American Homes 4 Rent and Ingredion Collects $4,041 a Month in Dividends. How Safe Is Each Check?",
-      "link": "https://www.tikr.com/blog/a-65-year-old-with-1250000-in-dominion-american-homes-4-rent-and-ingredion-collects-4169-a-month-in-dividends-how-safe-is-each-check?ref=yahoofinancedividend&tlnk=yf-261227-xq7fx3p4&.tsrc=rss",
-      "published": "Sun, 27 Dec 2026 18:33:15 +0000",
-      "summary": "Key TakeawaysA hypothetical $1,250,000 portfolio split evenly across Dominion Energy, American Homes 4 Rent and Ingredion pays about $48,500 a year in dividends at today\u2019s prices, a 3. 9% yield.",
       "is_signal": true
     },
     {
@@ -985,23 +985,12 @@
     {
       "ticker": null,
       "company": null,
-      "source": "The Punch",
+      "source": "Thegatewaypundit.com",
       "category": "broad",
-      "title": "Tackle petrol affordability challenges, marketers tell Tinubu",
-      "link": "https://punchng.com/tackle-petrol-affordability-challenges-marketers-tell-tinubu/",
-      "published": "2026-12-31T01:20:33Z",
-      "summary": "PETROAN urges President Tinubu to address petrol affordability and crude oil theft despite gains in refining and production under his reforms.\n\nRead More: https://punchng.com/tackle-petrol-affordability-challenges-marketers-tell-tinubu/",
-      "is_signal": true
-    },
-    {
-      "ticker": null,
-      "company": null,
-      "source": "Common Dreams",
-      "category": "broad",
-      "title": "'Blatantly Ignoring' Scientists and Locals, Trump Interior OKs Mining Near Boundary Waters",
-      "link": "https://www.commondreams.org/news/mining-in-the-boundary-waters",
-      "published": "2026-12-31T01:03:11Z",
-      "summary": "Environmentalists in Minnesota and beyond excoriated US President Donald Trump's administration on Wednesday for reinstating a pair of \"expired, unlawful\" mining leases for public lands in the watershed of the Boundary Waters Canoe Area Wilderness.The US Depa\u2026",
+      "title": "Montana\u2019s Obama Judge Keeps Freeing Immigration Detainees, Even When Agents Have Warrants",
+      "link": "https://www.thegatewaypundit.com/2026/12/montanas-obama-judge-keeps-freeing-immigration-detainees-even/",
+      "published": "2027-01-01T00:40:08Z",
+      "summary": "Federal judges across the country have been ordering the release of immigration detainees, in some cases because agents arrested them without a warrant and in others because they were held without a bond hearing.\nThe post Montana\u2019s Obama Judge Keeps Freeing I\u2026",
       "is_signal": false
     }
   ],
